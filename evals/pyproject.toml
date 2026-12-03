@@ -15,6 +15,7 @@ dev = ["pytest>=8"]
 
 [project.scripts]
 evals = "portafolio_evals.correr:main"
+redactar = "portafolio_evals.redactor:main"
 
 [tool.uv]
 package = true

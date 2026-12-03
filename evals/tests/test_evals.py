@@ -191,3 +191,21 @@ def test_evaluar_arma_un_veredicto_por_texto():
     r = evaluar([BLOQUE], REGLAS, Umbral(), {"b": {"reclutador": rec, "evidencia": evi}}, {"jueces": {"modelo": "m"}})
     assert r["textos"][0]["veredicto"]["estado"] == "pasa"
     assert r["costo_usd"] == pytest.approx(0.02)
+
+
+def test_redactor_revisa_nombres_cifras_y_largo():
+    from portafolio_evals import patrones as pt
+    from portafolio_evals.inventario import Bloque, Texto
+    from portafolio_evals.redactor import TextoNuevo, Variante, revisar
+
+    t = Texto(id="m:cases.x.d:es", texto="Construí un servidor MCP para el equipo de cuentas de la agencia.", pagina="P",
+              seccion="s", tipo="parrafo", idioma="es", fuente="m", alcance="reescribir")
+    b = Bloque(id="b", pagina="P", seccion="s", idioma="es", textos=[t])
+    reglas = pt.cargar_reglas(Path(__file__).resolve().parent.parent / "ai_patterns.yaml")
+    limpia = Variante(enfoque="x", textos=[TextoNuevo(id=t.id, texto="Hice el servidor MCP que usa el equipo de cuentas de la agencia.")])
+    assert revisar(b, limpia, reglas, set())["problemas"] == []
+    mala = Variante(enfoque="x", textos=[TextoNuevo(id=t.id, texto="Hice para Coppel un servidor MCP que hoy usan 47 personas del equipo.")])
+    probs = " ".join(revisar(b, mala, reglas, set())["problemas"])
+    assert "coppel" in probs and "«47»" in probs and "cifra descartada" in probs
+    falta = Variante(enfoque="x", textos=[TextoNuevo(id="otro", texto="Algo.")])
+    assert "ids distintos" in revisar(b, falta, reglas, set())["problemas"][0]

@@ -1,6 +1,6 @@
 {
   "descripcion": "Única fuente de datos para la reescritura (Fase 4). Solo entra lo que José Carlos confirmó o lo que viene de una fuente verificada. Sin nombres de clientes ni de personas.",
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-12-03",
   "hechos": [
     {
       "id": "osaka.acceso",
@@ -48,7 +48,7 @@
       "fuente": "E1 del perfil profesional (§7.1); el corpus no está en las colecciones actuales",
       "confianza": "media",
       "publicable": true,
-      "nota": "El corpus no se encontró en Firestore el 2026-11-25; se sostiene solo por E1. La proporción con fallas y la causa raíz son privadas (§18)."
+      "nota": "El corpus no se encontró en Firestore el 2026-11-25; se sostiene solo por E1. La proporción con fallas y la causa raíz son privadas (§18). Lo que sí encontró: el modelo hacía las cuentas por su cuenta (cifras inventadas) y fallas de interfaz (texto técnico visible, campos vacíos). Los tipos de falla de la muestra de 18 conversaciones no se le atribuyen."
     },
     {
       "id": "osaka.linea_base_tiempo",
@@ -116,7 +116,7 @@
       "fuente": "Firestore (conversations)",
       "confianza": "media; sin proporciones válidas",
       "publicable": true,
-      "nota": "Publicable como tipos de falla, nunca como porcentaje."
+      "nota": "Publicable como tipos de falla, nunca como porcentaje. Es otra revisión, no el diagnóstico de 484."
     },
     {
       "id": "osaka.skills",
@@ -305,6 +305,18 @@
       "fecha": "2026-11-25",
       "decision": "El perfil no se apuntala en cifras. Se cuenta por lo que construyó, cómo lo decidió y cómo midió la calidad. Solo entran cifras sólidas y verificadas (p. ej. libreria.personas_total, hopper.clasificador, osaka.diagnostico) y nunca como argumento principal. Las correcciones de cifras esperan a la Fase 5.",
       "fuente": "José Carlos en el hilo"
+    },
+    {
+      "caso": "mcp",
+      "fecha": "2026-12-03",
+      "decision": "Osaka es de solo lectura: consulta y reporta, no propone ni aplica ajustes en cuentas.",
+      "fuente": "casos-epa.md y juicio de la Fase 4"
+    },
+    {
+      "caso": "general",
+      "fecha": "2026-12-03",
+      "decision": "Describir su rol como dicen las fuentes (co-desarrolló, coordinó, diseñó). No convertirlo en arquitecto ni único autor.",
+      "fuente": "juicio de la Fase 4"
     }
   ],
   "fuentes_de_historias": [
