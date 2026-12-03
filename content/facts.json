@@ -1,0 +1,338 @@
+{
+  "descripcion": "Única fuente de datos para la reescritura (Fase 4). Solo entra lo que José Carlos confirmó o lo que viene de una fuente verificada. Sin nombres de clientes ni de personas.",
+  "actualizado": "2026-12-03",
+  "hechos": [
+    {
+      "id": "osaka.acceso",
+      "caso": "mcp",
+      "afirmacion": "Personas con acceso vigente a Osaka",
+      "valor": 47,
+      "universo": null,
+      "periodo": "corte 2026-11-25",
+      "fuente": "Firestore del MCP (usuarios con acceso), consulta del 2026-11-25; coincide con la captura de «Administrar usuarios» del 2026-10-29",
+      "confianza": "alta",
+      "publicable": false,
+      "nota": "Es acceso, no uso. Por decisión del 2026-11-25 no se publica."
+    },
+    {
+      "id": "osaka.uso_30d",
+      "caso": "mcp",
+      "afirmacion": "Personas con sesión en el MCP en los últimos 30 días",
+      "valor": 7,
+      "universo": "unas 200 personas en la agencia; 9 con sesión alguna vez desde 2026-03-26",
+      "periodo": "2026-10-26 a 2026-11-25",
+      "fuente": "Firestore del MCP (tokens de sesión)",
+      "confianza": "alta para el conteo; incluye cuentas de desarrollo",
+      "publicable": false,
+      "nota": "Mide inicios de sesión, no preguntas. Áreas: Performance, Datos, Cuentas y Dirección."
+    },
+    {
+      "id": "osaka.produccion_nueva",
+      "caso": "mcp",
+      "afirmacion": "Personas con conversaciones en la versión nueva de Osaka en producción",
+      "valor": 6,
+      "universo": "2 compañías",
+      "periodo": "hasta 2026-11-25",
+      "fuente": "Firestore de producción (conversaciones de Osaka)",
+      "confianza": "alta",
+      "publicable": false,
+      "nota": "Sin clientes reales todavía; probablemente uso interno o de prueba. No publicar."
+    },
+    {
+      "id": "osaka.diagnostico",
+      "caso": "mcp",
+      "afirmacion": "Conversaciones reales revisadas en el diagnóstico de calidad",
+      "valor": 484,
+      "universo": null,
+      "periodo": "2026 (versión Kyoto)",
+      "fuente": "E1 del perfil profesional (§7.1); el corpus no está en las colecciones actuales",
+      "confianza": "media",
+      "publicable": true,
+      "nota": "El corpus no se encontró en Firestore el 2026-11-25; se sostiene solo por E1. La proporción con fallas y la causa raíz son privadas (§18). Lo que sí encontró: el modelo hacía las cuentas por su cuenta (cifras inventadas) y fallas de interfaz (texto técnico visible, campos vacíos). Los tipos de falla de la muestra de 18 conversaciones no se le atribuyen."
+    },
+    {
+      "id": "osaka.linea_base_tiempo",
+      "caso": "mcp",
+      "afirmacion": "Tiempo para responder una pregunta de presupuesto antes de Osaka",
+      "valor": null,
+      "fuente": "sin fuente",
+      "confianza": null,
+      "publicable": false,
+      "nota": "sin dato"
+    },
+    {
+      "id": "osaka.decision",
+      "caso": "mcp",
+      "afirmacion": "Una decisión concreta tomada con Osaka",
+      "valor": null,
+      "fuente": "sin fuente",
+      "confianza": null,
+      "publicable": false,
+      "nota": "sin dato"
+    },
+    {
+      "id": "osaka.mcp_peticiones_30d",
+      "caso": "mcp",
+      "afirmacion": "Peticiones al servidor MCP en 30 días",
+      "valor": 9829,
+      "universo": null,
+      "periodo": "2026-10-26 a 2026-11-25",
+      "fuente": "logs de Cloud Run (POST /mcp)",
+      "confianza": "alta para el conteo; incluye reintentos y posible automatización",
+      "publicable": false,
+      "nota": "97 % desde conectores de Claude. 49 % en horario laboral. No equivale a personas ni a preguntas."
+    },
+    {
+      "id": "osaka.mcp_latencia",
+      "caso": "mcp",
+      "afirmacion": "Latencia de las respuestas correctas del MCP",
+      "valor": "mediana 70 ms, p95 3.7 s",
+      "universo": null,
+      "periodo": "30 días al 2026-11-25",
+      "fuente": "logs de Cloud Run",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "22 % de respuestas 400 sin causa registrada."
+    },
+    {
+      "id": "osaka.chat_legado",
+      "caso": "mcp",
+      "afirmacion": "Uso del chat web propio",
+      "valor": "30 personas; 14 de 29 lo usaron un solo día; pico abril–junio y caída desde julio",
+      "universo": null,
+      "periodo": "2026-01-22 a 2026-11-25",
+      "fuente": "Firestore (conversations, rateLimits)",
+      "confianza": "alta",
+      "publicable": false,
+      "nota": "Patrón de prueba sin hábito. La hipótesis de que el uso migró al MCP no está probada."
+    },
+    {
+      "id": "osaka.fallas_muestra",
+      "caso": "mcp",
+      "afirmacion": "Fallas vistas en una muestra de 18 conversaciones reales",
+      "valor": "desglose de nivel equivocado, sin respuesta, datos vacíos, datos inventados, texto técnico visible, error del proveedor",
+      "universo": "18 de 164 legibles",
+      "periodo": "2026-01 a 2026-10",
+      "fuente": "Firestore (conversations)",
+      "confianza": "media; sin proporciones válidas",
+      "publicable": true,
+      "nota": "Publicable como tipos de falla, nunca como porcentaje. Es otra revisión, no el diagnóstico de 484."
+    },
+    {
+      "id": "osaka.skills",
+      "caso": "mcp",
+      "afirmacion": "Skills en la tienda de agentes",
+      "valor": "72 (50 activas)",
+      "universo": null,
+      "periodo": "corte 2026-11-25",
+      "fuente": "Firestore",
+      "confianza": "alta",
+      "publicable": false,
+      "nota": "Ninguna inscripción registrada."
+    },
+    {
+      "id": "libreria.apertura",
+      "caso": "prompts",
+      "afirmacion": "Abrió a toda la agencia",
+      "valor": "noviembre de 2025 (primer recurso aprobado 2025-11-20)",
+      "periodo": "2025-11",
+      "fuente": "git del repo y Firestore (analytics, items)",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": null
+    },
+    {
+      "id": "libreria.personas_total",
+      "caso": "prompts",
+      "afirmacion": "Personas distintas que la han usado desde que abrió",
+      "valor": 190,
+      "universo": "agencia de unas 200 personas",
+      "periodo": "2025-11-12 a 2026-11-25",
+      "fuente": "Firestore (analytics), sin la cuenta del autor",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "Cualquier evento (entrar, ver, copiar). Incluye personas que ya salieron de la agencia."
+    },
+    {
+      "id": "libreria.personas_30d",
+      "caso": "prompts",
+      "afirmacion": "Personas en los últimos 30 días",
+      "valor": "39 entraron; 12 usaron o copiaron un recurso",
+      "periodo": "2026-10-26 a 2026-11-25",
+      "fuente": "Firestore (analytics)",
+      "confianza": "alta",
+      "publicable": "pendiente",
+      "nota": "El sitio dice 38. Uso mensual de 29 a 91 personas, con pico en febrero."
+    },
+    {
+      "id": "libreria.recursos",
+      "caso": "prompts",
+      "afirmacion": "Recursos publicados",
+      "valor": "44 (33 automatizaciones y 11 prompts; 0 casos)",
+      "periodo": "corte 2026-11-25",
+      "fuente": "Firestore (items)",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "El sitio dice «entre prompts, automatizaciones y casos»: no hay casos publicados. Hay 32 rechazados en revisión."
+    },
+    {
+      "id": "libreria.costo",
+      "caso": "prompts",
+      "afirmacion": "Costo de operación",
+      "valor": "54 a 73 MXN al mes",
+      "periodo": "desde 2026-08",
+      "fuente": "exportación de facturación de GCP",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "«0 USD al mes» es falso. Decir «menos de 4 USD al mes»."
+    },
+    {
+      "id": "hopper.reportes",
+      "caso": "dash",
+      "afirmacion": "Reportes recibidos en Hopper",
+      "valor": "9 reportes de 2 personas en el piloto",
+      "universo": "1 proyecto conectado",
+      "periodo": "2026-08-24 a 2026-09-09",
+      "fuente": "Firestore (HopperReports, HopperProjects) y GitHub",
+      "confianza": "alta",
+      "publicable": "pendiente",
+      "nota": "«149 reportes de 9 personas» no aparece en ninguna fuente."
+    },
+    {
+      "id": "hopper.clasificador",
+      "caso": "dash",
+      "afirmacion": "Prueba del clasificador",
+      "valor": "14 de 16 notas reales clasificadas igual que la clasificación esperada, por un agente que no veía las respuestas",
+      "periodo": "2026-08-21",
+      "fuente": "hopper/docs/taxonomia.md",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "Las 2 sin coincidencia estaban marcadas como ambiguas. No decir «igual que yo»."
+    },
+    {
+      "id": "hopper.linea_base",
+      "caso": "dash",
+      "afirmacion": "Cómo se reportaban los bugs antes de Hopper",
+      "valor": "una llamada por cada ronda de feedback y una matriz de Excel con notas de texto libre, casi vacía",
+      "periodo": "2026",
+      "fuente": "README y docs de Hopper",
+      "confianza": "media (cualitativa)",
+      "publicable": true,
+      "nota": "Sin medición de tiempos."
+    },
+    {
+      "id": "sku.tiempo",
+      "caso": "dash",
+      "afirmacion": "Análisis diario de SKU",
+      "valor": "de un día completo a unos 30 minutos",
+      "periodo": "2026",
+      "fuente": "estimación propia; sin medición en logs ni docs",
+      "confianza": "baja",
+      "publicable": true,
+      "nota": "Siempre como estimación propia. El ETL tarda una mediana de 32 s; la descarga del Excel de Meta sigue siendo manual. Co-desarrollado."
+    },
+    {
+      "id": "einstein.uso",
+      "caso": "einstein",
+      "afirmacion": "Uso de Einstein",
+      "valor": null,
+      "fuente": "sin acceso (backend en una VM de otro proyecto)",
+      "confianza": null,
+      "publicable": false,
+      "nota": "sin dato"
+    },
+    {
+      "id": "einstein.okr",
+      "caso": "einstein",
+      "afirmacion": "Einstein es uno de los OKR de EPA",
+      "valor": null,
+      "fuente": "dicho por José Carlos (2026-10-29); sin documento en los repos",
+      "confianza": "media",
+      "publicable": "pendiente",
+      "nota": null
+    },
+    {
+      "id": "migracion.claude",
+      "caso": "transformacion",
+      "afirmacion": "Migración de OpenAI a Claude en la agencia",
+      "valor": "Se migraron todas las cuentas existentes de OpenAI a Claude; Claude Team con licencia para todos los gerentes de EPA",
+      "periodo": "2026 (propuesta en mar 2026)",
+      "fuente": "José Carlos, 2026-12-03; propuesta por razones éticas a la dirección (casos-epa.md)",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "Él la propuso e impulsó."
+    },
+    {
+      "id": "coppel_branding.cierre",
+      "caso": "reportes",
+      "afirmacion": "Por qué no se terminó la automatización de reportes",
+      "valor": "Lo cambiaron de proyecto varias veces (Marketplaces y otros)",
+      "fuente": "José Carlos, 2026-12-03",
+      "confianza": "alta",
+      "publicable": "como aprendizaje, sin culpar a nadie",
+      "nota": null
+    },
+    {
+      "id": "verne.cierre",
+      "caso": "verne",
+      "afirmacion": "Qué pasó con Verne",
+      "valor": "Se usó poco; la dirección quería que aprendiera de lo que funcionaba en cada cuenta, no hubo tiempo para desarrollarlo y se abandonó",
+      "fuente": "José Carlos, 2026-12-03",
+      "confianza": "alta",
+      "publicable": "como historia de origen, sin nombrar a la dirección",
+      "nota": null
+    },
+    {
+      "id": "shannon.estado",
+      "caso": "shannon",
+      "afirmacion": "Benchmark Shannon",
+      "valor": "En pausa, esperando reorientarse",
+      "fuente": "José Carlos, 2026-12-03",
+      "confianza": "alta",
+      "publicable": false,
+      "nota": "No usar en el sitio."
+    }
+  ],
+  "decisiones": [
+    {
+      "caso": "mcp",
+      "fecha": "2026-11-25",
+      "decision": "Osaka se cuenta sin cifras de uso ni de adopción (ni 47, 7, 9 ni 32). Se cuenta por alcance (6 plataformas, MCP en producción para Claude), rol y el diagnóstico de calidad. La redacción tiene que brillar por lo concreto.",
+      "fuente": "José Carlos en el hilo"
+    },
+    {
+      "caso": "todos",
+      "fecha": "2026-11-25",
+      "decision": "El perfil no se apuntala en cifras. Se cuenta por lo que construyó, cómo lo decidió y cómo midió la calidad. Solo entran cifras sólidas y verificadas (p. ej. libreria.personas_total, hopper.clasificador, osaka.diagnostico) y nunca como argumento principal. Las correcciones de cifras esperan a la Fase 5.",
+      "fuente": "José Carlos en el hilo"
+    },
+    {
+      "caso": "mcp",
+      "fecha": "2026-12-03",
+      "decision": "Osaka es de solo lectura: consulta y reporta, no propone ni aplica ajustes en cuentas.",
+      "fuente": "casos-epa.md y juicio de la Fase 4"
+    },
+    {
+      "caso": "general",
+      "fecha": "2026-12-03",
+      "decision": "Describir su rol como dicen las fuentes (co-desarrolló, coordinó, diseñó). No convertirlo en arquitecto ni único autor.",
+      "fuente": "juicio de la Fase 4"
+    }
+  ],
+  "fuentes_de_historias": [
+    {
+      "archivo": "/mnt/project-files/portafolio/casos-epa.md",
+      "fecha": "2026-10-19",
+      "uso": "Historias, decisiones y momentos clave de 14 casos EPA. Respetar sus listas de «No publicar» y «No usar», y las correcciones posteriores del perfil (Einstein sí se usa hoy; solo la v1 no se usó)."
+    },
+    {
+      "archivo": "/mnt/project-files/portafolio/notas/",
+      "fecha": "2026-10-29",
+      "uso": "Anécdotas y voz de José Carlos (permiso dado el 2026-11-25). Sin nombres de jefes, del CEO ni de su pareja."
+    },
+    {
+      "archivo": "/mnt/project-files/portafolio/perfil-profesional.md",
+      "uso": "Fuente de verdad. §4 y §18 nunca se publican."
+    }
+  ]
+}
