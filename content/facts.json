@@ -250,6 +250,47 @@
       "confianza": "media",
       "publicable": "pendiente",
       "nota": null
+    },
+    {
+      "id": "migracion.claude",
+      "caso": "transformacion",
+      "afirmacion": "Migración de OpenAI a Claude en la agencia",
+      "valor": "Se migraron todas las cuentas existentes de OpenAI a Claude; Claude Team con licencia para todos los gerentes de EPA",
+      "periodo": "2026 (propuesta en mar 2026)",
+      "fuente": "José Carlos, 2026-12-03; propuesta por razones éticas a la dirección (casos-epa.md)",
+      "confianza": "alta",
+      "publicable": true,
+      "nota": "Él la propuso e impulsó."
+    },
+    {
+      "id": "coppel_branding.cierre",
+      "caso": "reportes",
+      "afirmacion": "Por qué no se terminó la automatización de reportes",
+      "valor": "Lo cambiaron de proyecto varias veces (Marketplaces y otros)",
+      "fuente": "José Carlos, 2026-12-03",
+      "confianza": "alta",
+      "publicable": "como aprendizaje, sin culpar a nadie",
+      "nota": null
+    },
+    {
+      "id": "verne.cierre",
+      "caso": "verne",
+      "afirmacion": "Qué pasó con Verne",
+      "valor": "Se usó poco; la dirección quería que aprendiera de lo que funcionaba en cada cuenta, no hubo tiempo para desarrollarlo y se abandonó",
+      "fuente": "José Carlos, 2026-12-03",
+      "confianza": "alta",
+      "publicable": "como historia de origen, sin nombrar a la dirección",
+      "nota": null
+    },
+    {
+      "id": "shannon.estado",
+      "caso": "shannon",
+      "afirmacion": "Benchmark Shannon",
+      "valor": "En pausa, esperando reorientarse",
+      "fuente": "José Carlos, 2026-12-03",
+      "confianza": "alta",
+      "publicable": false,
+      "nota": "No usar en el sitio."
     }
   ],
   "decisiones": [
