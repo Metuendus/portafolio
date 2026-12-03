@@ -265,5 +265,21 @@
       "decision": "El perfil no se apuntala en cifras. Se cuenta por lo que construyó, cómo lo decidió y cómo midió la calidad. Solo entran cifras sólidas y verificadas (p. ej. libreria.personas_total, hopper.clasificador, osaka.diagnostico) y nunca como argumento principal. Las correcciones de cifras esperan a la Fase 5.",
       "fuente": "José Carlos en el hilo"
     }
+  ],
+  "fuentes_de_historias": [
+    {
+      "archivo": "/mnt/project-files/portafolio/casos-epa.md",
+      "fecha": "2026-10-19",
+      "uso": "Historias, decisiones y momentos clave de 14 casos EPA. Respetar sus listas de «No publicar» y «No usar», y las correcciones posteriores del perfil (Einstein sí se usa hoy; solo la v1 no se usó)."
+    },
+    {
+      "archivo": "/mnt/project-files/portafolio/notas/",
+      "fecha": "2026-10-29",
+      "uso": "Anécdotas y voz de José Carlos (permiso dado el 2026-11-25). Sin nombres de jefes, del CEO ni de su pareja."
+    },
+    {
+      "archivo": "/mnt/project-files/portafolio/perfil-profesional.md",
+      "uso": "Fuente de verdad. §4 y §18 nunca se publican."
+    }
   ]
 }
