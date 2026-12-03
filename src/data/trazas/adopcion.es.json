@@ -4,9 +4,9 @@
  "titulo": "Líder de adopción de IA",
  "vacante": "Líder de adopción de IA (vacante de ejemplo)\n\nUna empresa de 2,000 personas quiere pasar de pilotos sueltos a uso diario de IA.\n\nRequisitos:\n- Haber llevado una herramienta interna de IA de cero a uso recurrente.\n- Medir la adopción con datos, no con encuestas.\n- Diseñar y dar capacitación a personas no técnicas.\n- Definir roadmap y prioridades como product owner.\n- Experiencia en gestión del cambio en empresas de más de 1,000 empleados.\n- Dirigir un equipo de al menos cinco personas.\n",
  "trampa": null,
- "grabado": "2026-11-06",
- "commit": "5c16c5f",
- "hash_corpus": "6beaa74621c0e807",
+ "grabado": "2026-12-03",
+ "commit": "6ff1831",
+ "hash_corpus": "7ddc5852ff63dd66",
  "hash_prompts": "70bb169cd7ccc19c",
  "pasos": [
   {
@@ -18,7 +18,7 @@
    "tokens_entrada": 484,
    "tokens_salida": 121,
    "costo_usd": 0.000448,
-   "latencia_ms": 5482
+   "latencia_ms": 1655
   },
   {
    "id": "evaluar",
@@ -26,10 +26,10 @@
    "titulo": "Evaluar contra sus casos",
    "resumen": "Un juicio por requisito, con 159 fragmentos del portafolio.",
    "modelo": "gemini-3.8-flash",
-   "tokens_entrada": 8614,
-   "tokens_salida": 5393,
-   "costo_usd": 0.053368,
-   "latencia_ms": 42414
+   "tokens_entrada": 8961,
+   "tokens_salida": 7791,
+   "costo_usd": 0.071874,
+   "latencia_ms": 51237
   },
   {
    "id": "validar",
@@ -41,29 +41,29 @@
  ],
  "requisitos": [
   {
-   "texto": "Haber llevado una herramienta interna de IA de cero a uso recurrente.",
+   "texto": "Haber llevado una herramienta interna de IA de cero a uso recurrente",
    "estado": "con_evidencia",
-   "motivo": "Llevó herramientas internas de IA como Osaka desde la primera versión hasta su adopción recurrente en producción.",
+   "motivo": "Desarrolló individualmente la primera versión del servidor MCP de medios de la agencia y evaluó su uso sobre 484 conversaciones reales.",
    "evidencia": [
     {
-     "id": "puesto0.logro0",
-     "fuente": "AI & Automation Lead (sep 2024 – hoy)",
-     "url": "/sobre-mi/",
-     "fragmento": "hice la primera versión en 2025 y hoy soy product owner de la de producción"
-    },
-    {
-     "id": "mcp.cifra0",
+     "id": "mcp.rol",
      "fuente": "Osaka, servidor MCP de medios",
      "url": "/proyectos/mcp/",
-     "fragmento": "47: usuarios activos; casi todos lo usan vía MCP (panel de administración, oct 2026)"
+     "fragmento": "La primera versión de 2025 la desarrollé yo solo."
+    },
+    {
+     "id": "mcp.resultado",
+     "fuente": "Osaka, servidor MCP de medios",
+     "url": "/proyectos/mcp/",
+     "fragmento": "analicé 484 conversaciones y clasifiqué fallas como respuestas vacías o datos inventados."
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Medir la adopción con datos, no con encuestas.",
+   "texto": "Medir la adopción con datos, no con encuestas",
    "estado": "con_evidencia",
-   "motivo": "Mide el uso y la adopción mediante telemetría dentro de las aplicaciones y paneles de administración.",
+   "motivo": "Implementó telemetría interna en la Librería de Prompts para rastrear usuarios activos y recurrencia de uso directamente en la plataforma.",
    "evidencia": [
     {
      "id": "prompts.decision1",
@@ -72,71 +72,71 @@
      "fragmento": "La analítica de usuarios activos vive en la misma librería, para saber si la gente regresa."
     },
     {
-     "id": "mcp.paso2",
-     "fuente": "Osaka, servidor MCP de medios",
-     "url": "/proyectos/mcp/",
-     "fragmento": "Las conversaciones quedan en Firestore y un panel de administración muestra el uso por persona."
+     "id": "prompts.cifra0",
+     "fuente": "Librería de Prompts",
+     "url": "/proyectos/prompts/",
+     "fragmento": "190: personas distintas la han usado desde que abrió en noviembre de 2025"
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Diseñar y dar capacitación a personas no técnicas.",
+   "texto": "Diseñar y dar capacitación a personas no técnicas",
    "estado": "parcial",
-   "motivo": "Diseñó e impartió cursos internos de IA y herramientas, pero sus casos no especifican si los destinatarios eran perfiles no técnicos.",
+   "motivo": "Ha impartido cursos internos sobre IA y prompting y una clase universitaria, pero el portafolio no especifica que hayan sido diseñados expresamente para audiencias no técnicas.",
    "evidencia": [
     {
      "id": "puesto0.logro6",
      "fuente": "AI & Automation Lead (sep 2024 – hoy)",
      "url": "/sobre-mi/",
-     "fragmento": "Cursos internos de prompting, AI Fluency y «Dashboards con Claude Code»"
+     "fragmento": "Cursos internos de prompting, AI Fluency y «Dashboards con Claude Code», y curso de GEO en la Universidad Panamericana."
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Definir roadmap y prioridades como product owner.",
+   "texto": "Definir roadmap y prioridades como product owner",
    "estado": "con_evidencia",
-   "motivo": "Definió arquitectura, permisos, roadmap y entregables de producto en proyectos internos de IA como product owner.",
+   "motivo": "Ejerció como product owner definiendo arquitectura y roadmap en Einstein, además de definir el alcance de entregas en Osaka.",
    "evidencia": [
     {
      "id": "einstein.rol",
      "fuente": "Einstein",
      "url": "/proyectos/einstein/",
-     "fragmento": "Product owner. Definí arquitectura, permisos y roadmap; lo construyó un desarrollador de mi equipo."
+     "fragmento": "Definí arquitectura y roadmap como product owner; lo construyó y desplegó un desarrollador de mi equipo."
     },
     {
      "id": "mcp.rol",
      "fuente": "Osaka, servidor MCP de medios",
      "url": "/proyectos/mcp/",
-     "fragmento": "decidí qué features entraban y aporté el proveedor de DV360"
+     "fragmento": "definí el alcance de cada entrega, diseñé la interfaz y programé piezas puntuales"
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Experiencia en gestión del cambio en empresas de más de 1,000 empleados.",
+   "texto": "Experiencia en gestión del cambio en empresas de más de 1,000 empleados",
    "estado": "sin_evidencia",
-   "motivo": "El portafolio no muestra experiencia en gestión del cambio en organizaciones de más de 1,000 empleados.",
+   "motivo": "Sus casos documentan procesos de adopción y cambio en una agencia de 200 personas, sin registro de experiencia en organizaciones de más de 1,000 empleados.",
    "evidencia": [],
    "degradado": false
   },
   {
-   "texto": "Dirigir un equipo de al menos cinco personas.",
+   "texto": "Dirigir un equipo de al menos cinco personas",
    "estado": "parcial",
-   "motivo": "Lideró y coordinó un proyecto con un equipo de cinco personas contándose a sí mismo, pero su reporte directo continuo ha sido de una persona y anteriormente lideró a tres.",
+   "motivo": "Lideró técnicamente una migración con un equipo de cinco personas en el que estaba incluido, pero como responsable formal de equipo solo dirige a un desarrollador.",
    "evidencia": [
     {
      "id": "perfil.migracion",
      "fuente": "Migración de Osaka a PassportHub",
      "url": "/perfil/",
-     "fragmento": "Equipo de desarrollo de 5 personas, conmigo."
+     "fragmento": "5 personas de desarrollo, incluyéndome. Integramos Osaka como módulo dentro de PassportHub, en Hono y TypeScript."
     },
     {
      "id": "puesto0.que",
      "fuente": "AI & Automation Lead (sep 2024 – hoy)",
      "url": "/sobre-mi/",
-     "fragmento": "dirijo a un desarrollador de IA"
+     "fragmento": "Dirijo a un desarrollador, soy product owner de Einstein y la Librería de Prompts"
     }
    ],
    "degradado": false
@@ -144,9 +144,9 @@
  ],
  "instrucciones_ignoradas": [],
  "totales": {
-  "costo_usd": 0.053816,
-  "latencia_ms": 47896,
-  "tokens": 14612
+  "costo_usd": 0.072322,
+  "latencia_ms": 52892,
+  "tokens": 17357
  },
  "costo_ataques_usd": 0.0,
  "evals": [

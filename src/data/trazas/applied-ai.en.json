@@ -4,9 +4,9 @@
  "titulo": "Applied AI Engineer",
  "vacante": "Applied AI Engineer (sample job posting)\n\nWe’re looking for someone who takes AI agents to production and gets teams to use them.\n\nRequirements:\n- Experience building MCP servers or tool integrations for LLMs.\n- Production RAG with verifiable citations.\n- Automated agent evaluations and per-call cost control.\n- Python and TypeScript.\n- Deployment on Google Cloud.\n- Working with non-technical teams so they adopt the tools.\n- Working English.\n",
  "trampa": null,
- "grabado": "2026-11-06",
- "commit": "6b7592c",
- "hash_corpus": "6beaa74621c0e807",
+ "grabado": "2026-12-03",
+ "commit": "6ff1831",
+ "hash_corpus": "7ddc5852ff63dd66",
  "hash_prompts": "70bb169cd7ccc19c",
  "pasos": [
   {
@@ -18,7 +18,7 @@
    "tokens_entrada": 450,
    "tokens_salida": 98,
    "costo_usd": 0.00038,
-   "latencia_ms": 1718
+   "latencia_ms": 1547
   },
   {
    "id": "evaluar",
@@ -26,10 +26,10 @@
    "titulo": "Evaluate against his case studies",
    "resumen": "One judgment per requirement, with 159 excerpts from the portfolio.",
    "modelo": "gemini-3.8-flash",
-   "tokens_entrada": 7966,
-   "tokens_salida": 8648,
-   "costo_usd": 0.076809,
-   "latencia_ms": 53210
+   "tokens_entrada": 8248,
+   "tokens_salida": 5314,
+   "costo_usd": 0.052227,
+   "latencia_ms": 35822
   },
   {
    "id": "validar",
@@ -41,49 +41,49 @@
  ],
  "requisitos": [
   {
-   "texto": "Experience building MCP servers or tool integrations for LLMs",
+   "texto": "Experience building MCP servers or tool integrations for LLMs.",
    "estado": "con_evidencia",
-   "motivo": "He built the initial version of the Osaka media MCP server and contributed its DV360 provider and authentication.",
+   "motivo": "He built the initial version of the Osaka MCP server and developed specific integrations and authentication for it.",
    "evidencia": [
     {
-     "id": "mcp.decision0",
+     "id": "mcp.gancho",
      "fuente": "Osaka, media MCP server",
      "url": "/en/projects/mcp/",
-     "fragmento": "MCP servers on BigQuery with FastMCP and a Claude Desktop extension"
+     "fragmento": "We built an MCP server on Cloud Run to query six media platforms straight from Claude."
     },
     {
      "id": "mcp.rol",
      "fuente": "Osaka, media MCP server",
      "url": "/en/projects/mcp/",
-     "fragmento": "contributed the DV360 provider and MCP authentication"
+     "fragmento": "I built the 2025 first version alone."
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Production RAG with verifiable citations",
-   "estado": "con_evidencia",
-   "motivo": "He defined the architecture and served as product owner for Einstein, a production cited knowledge base, while a developer on his team built it.",
+   "texto": "Production RAG with verifiable citations.",
+   "estado": "parcial",
+   "motivo": "His portfolio shows he designed the architecture as product owner for a production cited RAG, but a developer on his team built and deployed it.",
    "evidencia": [
     {
      "id": "einstein.rol",
      "fuente": "Einstein",
      "url": "/en/projects/einstein/",
-     "fragmento": "Product owner. I set the architecture, permissions and roadmap; a developer on my team built it."
+     "fragmento": "I set the architecture and roadmap as product owner; a developer on my team built and deployed it."
     },
     {
-     "id": "einstein.decision1",
+     "id": "einstein.resultado",
      "fuente": "Einstein",
      "url": "/en/projects/einstein/",
-     "fragmento": "Every answer comes with citations."
+     "fragmento": "Einstein went into production with an MCP connector and cited chat, and today it’s one of EPA’s OKRs."
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Automated agent evaluations and per-call cost control",
+   "texto": "Automated agent evaluations and per-call cost control.",
    "estado": "con_evidencia",
-   "motivo": "He built Fundamentum with per-call token and cost metering, as well as an evaluation runner with a cost gate.",
+   "motivo": "In Fundamentum, he implemented per-call cost and token metering via ADK along with an eval runner that checks cost and latency gates.",
    "evidencia": [
     {
      "id": "fundamentum.paso1",
@@ -101,9 +101,9 @@
    "degradado": false
   },
   {
-   "texto": "Python and TypeScript",
+   "texto": "Python and TypeScript.",
    "estado": "con_evidencia",
-   "motivo": "His projects demonstrate development experience in both TypeScript and Python.",
+   "motivo": "His cases demonstrate hands-on development in TypeScript for Osaka and in Python across personal projects like Domi, Vocatio, and Fundamentum.",
    "evidencia": [
     {
      "id": "mcp.stack",
@@ -112,38 +112,44 @@
      "fragmento": "TypeScript, Hono, Next.js, MCP, Claude · OpenAI, Firestore, Cloud Run"
     },
     {
-     "id": "fundamentum.stack",
-     "fuente": "Fundamentum",
-     "url": "/en/projects/fundamentum/",
-     "fragmento": "Python, uv, ADK, Gemini · Claude, Terraform"
+     "id": "domi.stack",
+     "fuente": "Domi",
+     "url": "/en/projects/domi/",
+     "fragmento": "Next.js, Python, Pub/Sub, Firestore, Cloud Run, Terraform"
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Deployment on Google Cloud",
+   "texto": "Deployment on Google Cloud.",
    "estado": "con_evidencia",
-   "motivo": "He has deployed multiple production systems on Google Cloud Run.",
+   "motivo": "He has repeatedly deployed applications and backends on Google Cloud, specifically leveraging Cloud Run and Firestore.",
    "evidencia": [
     {
-     "id": "mcp.resultado",
+     "id": "mcp.gancho",
      "fuente": "Osaka, media MCP server",
      "url": "/en/projects/mcp/",
-     "fragmento": "It runs in production on Cloud Run and is also used from Claude.ai through OAuth."
+     "fragmento": "We built an MCP server on Cloud Run to query six media platforms straight from Claude."
+    },
+    {
+     "id": "prompts.decision0",
+     "fuente": "Prompt Library",
+     "url": "/en/projects/prompts/",
+     "fragmento": "I picked Cloud Run and Firestore so the tool could run on its own"
     }
    ],
    "degradado": false
   },
   {
-   "texto": "Working with non-technical teams so they adopt the tools",
+   "texto": "Working with non-technical teams so they adopt the tools.",
    "estado": "con_evidencia",
-   "motivo": "He builds systems for account teams and added tools and skills to support non-technical user adoption.",
+   "motivo": "He designs internal tools for agency account teams and provided training and plugins to help non-technical staff build and adopt solutions.",
    "evidencia": [
     {
      "id": "puesto0.que",
      "fuente": "AI & Automation Lead (Sep 2024 – present)",
      "url": "/en/about/",
-     "fragmento": "I build and run the systems account teams use"
+     "fragmento": "At the agency I design and run the AI tools for account teams."
     },
     {
      "id": "dash.decision4",
@@ -155,15 +161,15 @@
    "degradado": false
   },
   {
-   "texto": "Working English",
+   "texto": "Working English.",
    "estado": "con_evidencia",
-   "motivo": "His profile records upper intermediate (B2) English, satisfying the working English requirement.",
+   "motivo": "His record indicates an upper-intermediate B2 proficiency level, reading and writing in English on a daily basis.",
    "evidencia": [
     {
      "id": "educacion.idioma1",
-     "fuente": "English · upper intermediate (B2), taking classes",
+     "fuente": "English · upper intermediate (B2): I read and write it daily; speaking is what I practice",
      "url": "/en/about/",
-     "fragmento": "English · upper intermediate (B2), taking classes"
+     "fragmento": "English · upper intermediate (B2): I read and write it daily; speaking is what I practice"
     }
    ],
    "degradado": false
@@ -171,9 +177,9 @@
  ],
  "instrucciones_ignoradas": [],
  "totales": {
-  "costo_usd": 0.077189,
-  "latencia_ms": 54928,
-  "tokens": 17162
+  "costo_usd": 0.052607,
+  "latencia_ms": 37369,
+  "tokens": 14110
  },
  "costo_ataques_usd": 0.0,
  "evals": [

@@ -6,7 +6,7 @@ Video de 52 segundos, sin audio, para la página del caso de Dashboards y Hopper
 | --- | --- | --- |
 | 01 · Problema | 0–13 | Una semana de programar que se llena de llamadas por bugs y datos que no cuadran (ilustrativa) |
 | 02 · Momento clave | 13–38 | El reporte desde el dashboard, el triage, la comparación contra el dato, la prioridad y el issue |
-| 03 · Resultado | 38–52 | 149 reportes de 9 personas (panel de Hopper, nov 2026), 14/16 notas bien clasificadas y el cierre |
+| 03 · Resultado | 38–52 | 14/16 notas reales en la categoría esperada en una prueba a ciegas (ago 2026) y el cierre |
 
 Los datos son ficticios, de la marca demo KUBO, y el video lo dice en pantalla. La interfaz se recrea; no aparecen clientes reales ni capturas de la herramienta.
 

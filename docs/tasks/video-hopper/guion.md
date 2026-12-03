@@ -29,7 +29,7 @@ Mismo formato que el de Osaka: 52 s, sin audio, 1920 × 1080, hecho en Remotion 
 
 | Seg. | Qué se ve | Texto en pantalla |
 | --- | --- | --- |
-| 38–47 | Dos cifras que cuentan hacia arriba y una frase | **149** reportes de 9 personas · **14/16** notas reales clasificadas igual que yo en la primera prueba; las otras 2 eran ambiguas. Fuente de reportes: panel de Hopper, noviembre de 2026. *«La IA hace el triage y la clasificación. A mí me queda el fix.»* |
+| 38–47 | Una cifra que cuenta hacia arriba y una frase | **14/16** notas reales que el clasificador puso en la categoría esperada en una prueba a ciegas; las otras 2 estaban marcadas como ambiguas. Fuente: prueba a ciegas, agosto de 2026. (La cifra de 149 reportes se retiró en diciembre de 2026: no aparece en ninguna fuente.) *«La IA hace el triage y la clasificación. A mí me queda el fix.»* |
 | 47–52 | Cierre | Hopper · QA para dashboards hechos con IA. **Lo diseñé y lo construí de punta a punta.** José Carlos Corona · josecarloscorona.dev |
 
 ## Decisiones del guion
@@ -48,4 +48,4 @@ Mismo formato que el de Osaka: 52 s, sin audio, 1920 × 1080, hecho en Remotion 
 - [ ] **`src/i18n/ui.ts`, líneas 119 y 263:** siguen diciendo que Gemini «solo lee el contexto que escribe el analista». No se tocó porque otra sesión tiene ese archivo con cambios.
 - [ ] **CV (`docs/tasks/ajustes-redaccion/cv-*.md` y los PDF):** siguen contando Hopper por la matriz de 993 filas.
 - [ ] **Trazas del agente:** el corpus cambió; hay que volver a grabarlas (`agente/README.md`).
-- [ ] **Explicar la diferencia con GitHub:** la búsqueda solo muestra 7 issues del bot, frente a 149 reportes.
+- [x] ~~**Explicar la diferencia con GitHub:** la búsqueda solo muestra 7 issues del bot, frente a 149 reportes.~~ Resuelto al retirar la cifra de 149 (no tiene fuente).
