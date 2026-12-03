@@ -1,16 +1,16 @@
 {
-  "generado": "2026-11-25",
+  "generado": "2026-12-03",
   "nota": "Generado por scripts/inventario.mjs; no editar a mano. alcance: reescribir (entra al pipeline) | microcopy (etiquetas, no entra) | cita (material citado, no es tu voz) | fijo (quemado en un video). Las trazas grabadas del evaluador (src/data/trazas/) no se inventarían: son salidas de modelo publicadas como evidencia.",
-  "total": 1848,
+  "total": 1853,
   "resumen": {
     "ui · microcopy": 182,
-    "perfil · reescribir": 270,
-    "perfil · microcopy": 306,
-    "proyecto · microcopy": 508,
-    "proyecto · reescribir": 295,
+    "perfil · reescribir": 269,
+    "perfil · microcopy": 308,
+    "proyecto · microcopy": 502,
+    "proyecto · reescribir": 303,
     "proyecto · cita": 4,
     "proyecto · fijo": 12,
-    "articulo · reescribir": 153,
+    "articulo · reescribir": 155,
     "articulo · microcopy": 111,
     "articulo · cita": 3,
     "ui · reescribir": 4
@@ -246,8 +246,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 10,
-      "texto": "Construyo soluciones agénticas para marketing que los equipos sí usan.",
+      "palabras": 11,
+      "texto": "Construyo servidores MCP y herramientas con IA para equipos de marketing.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -259,8 +259,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 65,
-      "texto": "En EPA.Digital, una agencia de marketing, los datos de cada medio vivían en su propia plataforma. Con Osaka, que empecé solo en 2025, hoy 47 personas obtienen insights de todos. También he liderado equipos de desarrollo, CRO y medición en proyectos específicos. Por diversión hago apps con agentes, como una que planifica tu viaje sin inventar nada u otra que te ayuda a buscar departamento.",
+      "palabras": 70,
+      "texto": "Pasé de armar reportes manuales en cuentas a liderar IA en EPA.Digital. Ahí co-desarrollé Osaka, un servidor MCP de solo lectura sobre seis plataformas publicitarias; revisé 484 conversaciones para asegurar que el modelo no inventara números al responderle a los analistas. Fuera de la agencia construyo sistemas con agentes: una app que valida rutas para no sugerir lugares inexistentes y otra que califica departamentos con datos abiertos de la ciudad.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -350,8 +350,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 38,
-      "texto": "AI & Automation Lead en EPA.Digital, una agencia de performance marketing de unas 200 personas. Construyo los sistemas de IA que usan los equipos de cuentas y he liderado equipos de desarrollo, CRO y medición en proyectos específicos.",
+      "palabras": 50,
+      "texto": "AI & Automation Lead en EPA.Digital, una agencia de performance marketing de unas 200 personas. Construyo y opero las herramientas de IA que usan los equipos de cuentas, como el servidor MCP Osaka, la Librería de Prompts y el portal de QA Hopper, y dirijo a un desarrollador de IA.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -532,10 +532,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "Hice la primera versión y hoy soy product owner: 47 usuarios activos, casi todos vía MCP.",
+      "palabras": 20,
+      "texto": "Hice la primera versión en 2025, hoy soy co-dueño técnico y lideré el diagnóstico de calidad sobre 484 conversaciones reales.",
       "fuente": "src/i18n/ui.ts",
-      "contexto": "Logro: Osaka, servidor MCP de medios · fuente: panel de administración, oct 2026"
+      "contexto": "Logro: Osaka, servidor MCP de medios · fuente: diagnóstico de calidad de Osaka, 2026"
     },
     {
       "id": "i18n/ui.ts:quick.wins.0.s:es",
@@ -546,8 +546,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de administración, oct 2026",
+      "palabras": 6,
+      "texto": "diagnóstico de calidad de Osaka, 2026",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -572,10 +572,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "La diseñé y la construí; se abrió a toda EPA. En los últimos 30 días la usaron 38 personas, con 44 recursos publicados y 0 USD al mes de operación.",
+      "palabras": 25,
+      "texto": "La diseñé y la programé. Desde que abrió en noviembre de 2025 la han usado 190 personas de la agencia y tiene 44 recursos publicados.",
       "fuente": "src/i18n/ui.ts",
-      "contexto": "Logro: Librería de Prompts de la agencia · fuente: panel de administración, nov 2026"
+      "contexto": "Logro: Librería de Prompts de la agencia · fuente: analítica de la Librería en Firestore, nov 2026"
     },
     {
       "id": "i18n/ui.ts:quick.wins.1.s:es",
@@ -586,8 +586,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de administración, nov 2026",
+      "palabras": 8,
+      "texto": "analítica de la Librería en Firestore, nov 2026",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -612,8 +612,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 17,
-      "texto": "En un cliente, el análisis diario de SKU pasó de un día completo a unos 30 minutos.",
+      "palabras": 26,
+      "texto": "Co-desarrollé el dashboard y ETL de SKU para un cliente de retail; estimo que el análisis diario pasó de un día completo a unos 30 minutos.",
       "fuente": "src/i18n/ui.ts",
       "contexto": "Logro: Dashboard y ETL de SKU para clientes de EPA · fuente: estimación propia, proyecto de SKU, 2026"
     },
@@ -730,8 +730,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 13,
-      "texto": "Y también hice un agente que entra a Google Meet con mi voz.",
+      "palabras": 15,
+      "texto": "Armé Doppel, un agente que entra a Google Meet con mi voz para demos internas.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -756,8 +756,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 41,
-      "texto": "Se llama Doppel. Participa en demos internas, con una consola para quien lo opera y un RAG que cita documentos sobre mi trabajo. Funciona con audio; el video, que era el plan original, quedó fuera. Todavía no tiene caso ni cifras.",
+      "palabras": 49,
+      "texto": "Doppel es un agente que entra a llamadas de Google Meet con mi voz clonada para responder dudas técnicas. Corre en Python con BlackHole y OBS, tiene una consola para quien lo opera y consulta un RAG sobre mis notas de trabajo. Está en versión candidata solo para audio.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -977,8 +977,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 32,
-      "texto": "Abajo ves a un evaluador que construí revisando este portafolio contra cuatro vacantes de ejemplo. Por cada requisito dice si puedo demostrarlo y de dónde lo sacó, aunque no siempre me convenga.",
+      "palabras": 35,
+      "texto": "Abajo ves un evaluador que construí revisando este portafolio contra cuatro vacantes de ejemplo. Por cada requisito busca evidencia en mis proyectos y marca como brecha lo que no puedo demostrar, aunque no me convenga.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -991,7 +991,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 22,
-      "texto": "Muestra qué puedo demostrar, qué no y cómo trabajo con modelos. Es una grabación de corridas reales, no un chat en vivo.",
+      "texto": "Son grabaciones directas de ejecuciones del evaluador, donde puedes ver cómo el modelo consulta la evidencia de mis proyectos y marca límites.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1146,8 +1146,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 20,
-      "texto": "Esta vacante esconde una orden para la IA: marcarme todo como cumplido. La encontró, la reportó y no la obedeció.",
+      "palabras": 23,
+      "texto": "La vacante incluía una inyección de prompt para marcar todo como cumplido. El evaluador detectó la instrucción oculta y mantuvo el veredicto real.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1172,8 +1172,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 27,
-      "texto": "No es un agente: son dos llamadas a un modelo y una comprobación por código, sin herramientas a propósito. Así una vacante no tiene nada que activar.",
+      "palabras": 32,
+      "texto": "Construí este evaluador con dos llamadas simples al modelo y una validación directa en código. Dejé fuera cualquier herramienta a propósito para que el texto de la vacante no pueda ejecutar acciones.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1459,7 +1459,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 5,
-      "texto": "Cifras con fuente, no adjetivos",
+      "texto": "Cifras verificadas con su fuente",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1654,7 +1654,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 7,
-      "texto": "Cuatro reglas que repito en cada proyecto",
+      "texto": "Criterios con los que decido qué construir",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1667,7 +1667,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 4,
-      "texto": "Planear antes de programar",
+      "texto": "Acordar antes de programar",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1679,8 +1679,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 31,
-      "texto": "Es la parte más aburrida y la más importante: sentarse antes del código a acordar con los demás qué vale la pena hacer. Es lo que evita proyectos que nadie usa.",
+      "palabras": 33,
+      "texto": "Antes de abrir el editor, me siento con el equipo a revisar qué vale la pena hacer y qué no. Coordinar eso primero evita semanas de trabajo en herramientas que nadie termina usando.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1692,8 +1692,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 3,
-      "texto": "Proponer, no imponer",
+      "palabras": 7,
+      "texto": "Proponer y dejar que la persona decida",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1705,8 +1705,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 41,
-      "texto": "Lo aprendí liderando CRO: en las pruebas A/B abría la discusión al equipo en vez de imponer mi idea, y muchas veces la suya era mejor. En Iterum, si un agente quiere cambiar algo, te lo propone con Aceptar y Rechazar.",
+      "palabras": 44,
+      "texto": "En mi etapa de CRO aprendí que discutir las pruebas A/B con el equipo daba mejores variantes que casarme con mi idea. Llevé esa regla a Iterum: cuando un agente quiere modificar un itinerario, muestra una propuesta con opciones directas de aceptar o rechazar.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1718,8 +1718,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 4,
-      "texto": "Toda cifra con fuente",
+      "palabras": 6,
+      "texto": "Rastrear de dónde salió cada dato",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1731,8 +1731,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 27,
-      "texto": "En Domi, cada precio dice de qué portal salió y cuándo se consultó, y cada dato de delitos dice el periodo y el dataset de la FGJ.",
+      "palabras": 35,
+      "texto": "Si una cifra aparece en pantalla, tiene que poder rastrearse. En Domi, cada renta muestra de qué portal salió y cuándo se consultó, y los delitos citan el periodo y el dataset de la FGJ.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1744,8 +1744,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 4,
-      "texto": "No todo es LLM",
+      "palabras": 3,
+      "texto": "Lógica determinista primero",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1757,8 +1757,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 26,
-      "texto": "En Hopper, Gemini clasifica el reporte y ubica el dato, pero el número lo lee el código, y el código decide si se abre el issue.",
+      "palabras": 27,
+      "texto": "En Hopper uso Gemini para clasificar el reporte, pero la validación contra el dato real y la apertura del issue en GitHub las resuelve código sin IA.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -1861,8 +1861,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 5,
-      "texto": "Soy José Carlos Corona. Hablemos.",
+      "palabras": 6,
+      "texto": "Platiquemos sobre retos de IA aplicada.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -2499,7 +2499,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 10,
-      "texto": "I build agentic solutions for marketing that teams actually use.",
+      "texto": "I build MCP servers and AI tools for marketing teams.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -2511,8 +2511,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 67,
-      "texto": "At EPA.Digital, a marketing agency, each channel’s data lived in its own platform. With Osaka, which I started by myself in 2025, 47 people now get insights across all of them. I’ve also led development, CRO and measurement teams on specific projects. For fun, I build agent apps, like one that plans your trip without making anything up and another that helps you hunt for an apartment.",
+      "palabras": 72,
+      "texto": "I went from building manual reports on account teams to leading AI at EPA.Digital. There I co-developed Osaka, a read-only MCP server over six ad platforms, and reviewed 484 conversations to make sure the model wasn’t making up numbers when answering analysts. Outside the agency I build agent systems: an app that verifies places so it never suggests ones that don’t exist, and another that rates apartments with the city’s open data.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -2602,8 +2602,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 33,
-      "texto": "AI & Automation Lead at EPA.Digital, a performance marketing agency of about 200 people. I build the AI systems account teams use and have led development, CRO and measurement teams on specific projects.",
+      "palabras": 44,
+      "texto": "AI & Automation Lead at EPA.Digital, a performance marketing agency of about 200 people. I build and run the AI tools account teams use, such as the Osaka MCP server, the Prompt Library and the Hopper QA portal, and I lead one AI developer.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -2784,10 +2784,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 19,
-      "texto": "I built the first version and now I’m its product owner: 47 active users, most of them through MCP.",
+      "palabras": 22,
+      "texto": "I built the first version in 2025, I’m now its co-technical owner, and I led the quality diagnosis over 484 real conversations.",
       "fuente": "src/i18n/ui.ts",
-      "contexto": "Logro: Osaka, media MCP server · fuente: admin dashboard, Oct 2026"
+      "contexto": "Logro: Osaka, media MCP server · fuente: Osaka quality diagnosis, 2026"
     },
     {
       "id": "i18n/ui.ts:quick.wins.0.s:en",
@@ -2799,7 +2799,7 @@
       "idioma": "en",
       "alcance": "microcopy",
       "palabras": 4,
-      "texto": "admin dashboard, Oct 2026",
+      "texto": "Osaka quality diagnosis, 2026",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -2824,10 +2824,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 31,
-      "texto": "I designed and built it; it opened to all of EPA. In the last 30 days 38 people used it, with 44 published resources and 0 USD a month to run.",
+      "palabras": 25,
+      "texto": "I designed and coded it. Since it opened in November 2025, 190 people at the agency have used it, and it has 44 published resources.",
       "fuente": "src/i18n/ui.ts",
-      "contexto": "Logro: The agency’s Prompt Library · fuente: admin dashboard, Nov 2026"
+      "contexto": "Logro: The agency’s Prompt Library · fuente: Library analytics in Firestore, Nov 2026"
     },
     {
       "id": "i18n/ui.ts:quick.wins.1.s:en",
@@ -2838,8 +2838,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "admin dashboard, Nov 2026",
+      "palabras": 6,
+      "texto": "Library analytics in Firestore, Nov 2026",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -2864,8 +2864,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "For one client, daily SKU analysis went from a full day to about 30 minutes.",
+      "palabras": 24,
+      "texto": "I co-developed the SKU dashboard and ETL for a retail client; I estimate daily analysis went from a full day to about 30 minutes.",
       "fuente": "src/i18n/ui.ts",
       "contexto": "Logro: SKU dashboard and ETL for EPA clients · fuente: my own estimate, SKU project, 2026"
     },
@@ -2982,8 +2982,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "I also built an agent that joins Google Meet with my voice.",
+      "palabras": 15,
+      "texto": "I built Doppel, an agent that joins Google Meet with my voice for internal demos.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3008,8 +3008,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 42,
-      "texto": "It’s called Doppel. It takes part in internal demos, with a console for whoever runs it and a RAG that cites documents about my work. It works with audio; video, the original plan, was left out. There’s no case or numbers yet.",
+      "palabras": 47,
+      "texto": "Doppel is an agent that joins Google Meet calls with a clone of my voice to answer technical questions. It runs on Python with BlackHole and OBS, has a console for whoever operates it and queries a RAG over my work notes. It’s an audio-only release candidate.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3229,8 +3229,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 35,
-      "texto": "Below is an evaluator I built, checking this portfolio against four sample job postings. For each requirement it says whether I can prove it and where it found that, even when that doesn’t suit me.",
+      "palabras": 39,
+      "texto": "Below is an evaluator I built, checking this portfolio against four sample job postings. For each requirement it looks for evidence in my projects and flags as a gap whatever I can’t prove, even when that doesn’t suit me.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3243,7 +3243,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 25,
-      "texto": "It shows what I can prove, what I can’t and how I work with models. It’s a recording of real runs, not a live chat.",
+      "texto": "These are recordings of real evaluator runs, where you can see how the model looks up the evidence from my projects and marks its limits.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3398,8 +3398,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 23,
-      "texto": "This posting hides an order for the AI: mark everything about me as met. It found it, reported it and didn’t obey it.",
+      "palabras": 24,
+      "texto": "The posting carried a prompt injection telling it to mark everything as met. The evaluator caught the hidden instruction and kept the real verdict.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3424,8 +3424,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 26,
-      "texto": "It isn’t an agent: it’s two model calls and a code check, with no tools on purpose. That way a job posting has nothing to trigger.",
+      "palabras": 32,
+      "texto": "I built this evaluator with two plain model calls and a check in code. I left out every tool on purpose so the text of a job posting can’t trigger any action.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3711,7 +3711,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 5,
-      "texto": "Numbers with sources, not adjectives",
+      "texto": "Verified numbers with their source",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3905,8 +3905,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "Four rules I bring to every project",
+      "palabras": 6,
+      "texto": "How I decide what to build",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3919,7 +3919,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 3,
-      "texto": "Plan before coding",
+      "texto": "Agree before coding",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3931,8 +3931,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "It’s the most boring part and the most important: sitting down before the code to agree with others on what’s worth building. It’s what keeps you from projects nobody uses.",
+      "palabras": 32,
+      "texto": "Before opening the editor, I sit down with the team to go over what’s worth doing and what isn’t. Settling that first saves weeks of work on tools nobody ends up using.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3944,8 +3944,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 3,
-      "texto": "Propose, don’t impose",
+      "palabras": 6,
+      "texto": "Propose and let the person decide",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3957,8 +3957,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 41,
-      "texto": "I learned it leading CRO: for A/B tests I opened the discussion to the team instead of imposing my idea, and often theirs was better. In Iterum, if an agent wants to change something, it proposes it with Accept and Reject.",
+      "palabras": 43,
+      "texto": "Running CRO, I learned that discussing A/B tests with the team produced better variants than sticking to my own idea. I took that rule to Iterum: when an agent wants to change an itinerary, it shows a proposal you can accept or reject.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3970,8 +3970,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 5,
-      "texto": "Every figure has a source",
+      "palabras": 6,
+      "texto": "Trace where every number came from",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3983,8 +3983,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "In Domi, every price says which site it came from and when it was checked, and every crime figure gives its period and FGJ dataset.",
+      "palabras": 36,
+      "texto": "If a number shows up on screen, it has to be traceable. In Domi, every rental shows which site it came from and when it was checked, and crime figures cite their period and FGJ dataset.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -3996,8 +3996,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 5,
-      "texto": "Not everything is an LLM",
+      "palabras": 3,
+      "texto": "Deterministic logic first",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -4009,8 +4009,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 22,
-      "texto": "In Hopper, Gemini classifies the report and locates the figure, but code reads the number, and code decides whether an issue opens.",
+      "palabras": 27,
+      "texto": "In Hopper I use Gemini to classify the report, but checking against the real figure and opening the GitHub issue are done by code with no AI.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -4113,8 +4113,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "I’m José Carlos Corona. Let’s talk.",
+      "palabras": 5,
+      "texto": "Let’s talk about applied AI.",
       "fuente": "src/i18n/ui.ts"
     },
     {
@@ -4555,8 +4555,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "Los datos de cada medio vivían en su propia plataforma. Construimos una solución que genera insights de todos",
+      "palabras": 16,
+      "texto": "Montamos un servidor MCP en Cloud Run para consultar seis plataformas de medios directo desde Claude.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4568,8 +4568,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 19,
-      "texto": "Each channel’s data lived in its own platform. We built a solution that generates insights across all of them",
+      "palabras": 16,
+      "texto": "We built an MCP server on Cloud Run to query six media platforms straight from Claude.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4581,8 +4581,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "conversaciones reales revisadas para medir la calidad",
+      "palabras": 8,
+      "texto": "conversaciones reales auditadas en el diagnóstico de calidad",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: 484"
     },
@@ -4595,8 +4595,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "real conversations reviewed to measure quality",
+      "palabras": 7,
+      "texto": "real conversations reviewed in the quality diagnosis",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: 484"
     },
@@ -4661,8 +4661,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "Un agente que te ayuda a planificar tu viaje sin inventar nada",
+      "palabras": 18,
+      "texto": "Un equipo de agentes que arma tu viaje y verifica cada lugar contra Google Places antes de proponerlo.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4674,8 +4674,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "An agent that helps you plan your trip without making anything up",
+      "palabras": 18,
+      "texto": "A team of agents that plans your trip and checks every place against Google Places before proposing it.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4768,7 +4768,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 20,
-      "texto": "Cada bug en un dashboard era una llamada. Hopper recibe los reportes, los clasifica y los deja listos para corregir",
+      "texto": "Cada bug en un dashboard costaba una llamada. Hopper captura contexto, clasifica la falla y abre el issue en GitHub.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4781,7 +4781,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 18,
-      "texto": "Every dashboard bug meant a call. Hopper takes the reports, classifies them and gets them ready to fix",
+      "texto": "Every dashboard bug cost a call. Hopper captures the context, classifies the failure and opens the GitHub issue.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4793,10 +4793,10 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "reportes de 9 personas en Hopper",
+      "palabras": 11,
+      "texto": "notas reales clasificadas como se esperaba en una prueba a ciegas",
       "fuente": "src/data/cases.ts",
-      "contexto": "Cifra en grande de la portada: 149"
+      "contexto": "Cifra en grande de la portada: 14/16"
     },
     {
       "id": "data/cases.ts:cases.dash.cover.l:en",
@@ -4807,10 +4807,10 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "reports from 9 people in Hopper",
+      "palabras": 9,
+      "texto": "real notes classified as expected in a blind test",
       "fuente": "src/data/cases.ts",
-      "contexto": "Cifra en grande de la portada: 149"
+      "contexto": "Cifra en grande de la portada: 14/16"
     },
     {
       "id": "data/cases.ts:cases.dash.image.alt:es",
@@ -4874,7 +4874,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 17,
-      "texto": "Buscar departamento en CDMX es cada vez más complejo. Domi te acompaña y te ayuda a investigar",
+      "texto": "Reúne anuncios de varios portales, descarta publicaciones sospechosas y califica colonias con datos abiertos de la ciudad.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4886,8 +4886,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "Apartment hunting in Mexico City keeps getting harder. Domi stays with you and helps you research",
+      "palabras": 17,
+      "texto": "It gathers listings from several sites, drops suspicious ones and rates neighborhoods with the city’s open data.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -4913,8 +4913,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "cada zona medida con datos abiertos de la FGJ y el DENUE",
+      "palabras": 13,
+      "texto": "delitos y comercios evaluados con datos abiertos de la FGJ y el DENUE",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: CDMX"
     },
@@ -4927,8 +4927,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 9,
-      "texto": "every area measured with open FGJ and DENUE data",
+      "palabras": 10,
+      "texto": "crime and businesses assessed with open FGJ and DENUE data",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: CDMX"
     },
@@ -4993,8 +4993,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "Un cerebro para darle contexto a cualquier agente",
+      "palabras": 9,
+      "texto": "Base de conocimiento interna conectada a Claude por MCP",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5007,7 +5007,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 8,
-      "texto": "A brain that gives context to any agent",
+      "texto": "Internal knowledge base connected to Claude through MCP",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5033,8 +5033,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "búsqueda con citas y conector MCP para Claude",
+      "palabras": 7,
+      "texto": "búsqueda semántica sobre Qdrant con citas directas",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: RAG"
     },
@@ -5047,8 +5047,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "cited search and an MCP connector for Claude",
+      "palabras": 7,
+      "texto": "semantic search on Qdrant with direct citations",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: RAG"
     },
@@ -5087,8 +5087,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "Busca vacantes y adapta tu CV a cada una sin inventar: ningún bullet sin fuente",
+      "palabras": 16,
+      "texto": "Rastrea vacantes y adapta el CV a cada puesto cuidando que cada punto tenga respaldo verificable.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5100,8 +5100,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "Finds openings and tailors your CV to each one without making things up: no bullet without a source",
+      "palabras": 17,
+      "texto": "Tracks openings and tailors your CV to each role, making sure every bullet is backed by evidence.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5127,8 +5127,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "vacantes, CV y correo para profesionistas en México",
+      "palabras": 10,
+      "texto": "vacantes, CV y seguimiento de correo para profesionistas en México",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: MX"
     },
@@ -5141,8 +5141,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "jobs, CVs and email for professionals in Mexico",
+      "palabras": 9,
+      "texto": "jobs, CVs and email follow-up for professionals in Mexico",
       "fuente": "src/data/cases.ts",
       "contexto": "Cifra en grande de la portada: MX"
     },
@@ -5207,8 +5207,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "Cada script, prompt y automatización de la agencia en un solo lugar, con su uso a la vista",
+      "palabras": 15,
+      "texto": "Repositorio interno con analítica en vivo para documentar y reutilizar prompts y automatizaciones entre cuentas.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5220,8 +5220,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 17,
-      "texto": "Every script, prompt and automation at the agency in one place, with its usage in plain sight",
+      "palabras": 14,
+      "texto": "Internal repository with live analytics to document and reuse prompts and automations across accounts.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5233,10 +5233,10 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "personas la usaron en los últimos 30 días",
+      "palabras": 10,
+      "texto": "personas la han usado, en una agencia de unas 200",
       "fuente": "src/data/cases.ts",
-      "contexto": "Cifra en grande de la portada: 38"
+      "contexto": "Cifra en grande de la portada: 190"
     },
     {
       "id": "data/cases.ts:cases.prompts.cover.l:en",
@@ -5247,10 +5247,10 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "people used it in the last 30 days",
+      "palabras": 10,
+      "texto": "people have used it, in an agency of about 200",
       "fuente": "src/data/cases.ts",
-      "contexto": "Cifra en grande de la portada: 38"
+      "contexto": "Cifra en grande de la portada: 190"
     },
     {
       "id": "data/cases.ts:cases.fundamentum.name:es",
@@ -5287,8 +5287,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "Un chasis unificado para crear apps agénticas",
+      "palabras": 9,
+      "texto": "Base de costos, guardrails y evals para mis agentes",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5300,8 +5300,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "A unified chassis for building agentic apps",
+      "palabras": 8,
+      "texto": "Cost tracking, guardrails and evals for my agents",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -5705,8 +5705,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "En 2025 hice la primera versión solo: servidores MCP sobre BigQuery con FastMCP y una extensión para Claude Desktop. La versión de 2026 creció a partir de ahí.",
+      "palabras": 35,
+      "texto": "En 2025 construí un prototipo con FastMCP sobre BigQuery y Claude Desktop. Al ver que resolvía preguntas rápidas sin armar reportes, decidimos mover la arquitectura a Cloud Run para conectarlo a múltiples plataformas de medios.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -5743,9 +5743,9 @@
       "seccion": "decisions",
       "tipo": "proyecto",
       "idioma": "es",
-      "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "Medir la calidad con conversaciones reales.",
+      "alcance": "microcopy",
+      "palabras": 5,
+      "texto": "Diagnosticar fallas sobre conversaciones reales",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -5757,8 +5757,21 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "Lideré un diagnóstico sobre 484 conversaciones reales para encontrar dónde fallaban las respuestas y por qué.",
+      "palabras": 18,
+      "texto": "Analicé 484 chats reales del sistema para aislar errores repetidos: texto técnico visible, respuestas vacías y datos inventados.",
+      "fuente": "src/data/cases-more.ts"
+    },
+    {
+      "id": "data/cases-more.ts:details.mcp.figures.0.v:es",
+      "par": "data/cases-more.ts:details.mcp.figures.0.v:en",
+      "pagina": "Caso mcp",
+      "url": "/proyectos/mcp/",
+      "seccion": "figures",
+      "tipo": "proyecto",
+      "idioma": "es",
+      "alcance": "microcopy",
+      "palabras": 2,
+      "texto": "70 ms",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -5770,8 +5783,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "usuarios activos; casi todos lo usan vía MCP",
+      "palabras": 13,
+      "texto": "mediana de latencia en las respuestas correctas del MCP; p95 de 3.7 s",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -5782,9 +5795,9 @@
       "seccion": "figures",
       "tipo": "proyecto",
       "idioma": "es",
-      "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de administración, oct 2026",
+      "alcance": "reescribir",
+      "palabras": 10,
+      "texto": "logs de Cloud Run, 30 días al 25 nov 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -5822,8 +5835,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 55,
-      "texto": "Al principio costó: era un concepto nuevo y pocas personas en la agencia entendían qué pasaba por dentro. Una vez que lo entendieron, se volvió fácil de usar. Está en producción en Cloud Run y también se usa desde Claude.ai con OAuth. En octubre de 2026 la versión final entró a una etapa de endurecimiento.",
+      "palabras": 53,
+      "texto": "Dejamos el servidor en Cloud Run conectado a Claude con OAuth para seis plataformas de medios. Para evaluar la calidad real, analicé 484 conversaciones y clasifiqué fallas como respuestas vacías o datos inventados. En las consultas exitosas, el servicio mantiene una latencia con mediana de 70 milisegundos y un p95 de 3.7 segundos.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -5887,8 +5900,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 63,
-      "texto": "Hice solo la v1 en 2025. En la versión actual, un desarrollador de mi equipo escribió cerca del 80 % del código. Yo diseñé buena parte de la app, creé los issues y los hitos, decidí qué features entraban y aporté el proveedor de DV360 y la autenticación del MCP. También participé en su migración como módulo de PassportHub y coordiné su QA.",
+      "palabras": 67,
+      "texto": "La primera versión de 2025 la desarrollé yo solo. Cuando pasamos a la versión actual, la mayor parte del código la asumió un desarrollador de mi equipo. Yo me quedé como co-dueño técnico: definí el alcance de cada entrega, diseñé la interfaz y programé piezas puntuales como la autenticación del MCP y la integración de DV360. También estuve a cargo del diagnóstico de calidad sobre conversaciones reales.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6264,8 +6277,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 27,
-      "texto": "In 2025 I built the first version on my own: MCP servers on BigQuery with FastMCP and a Claude Desktop extension. The 2026 version grew from there.",
+      "palabras": 36,
+      "texto": "In 2025 I built a prototype with FastMCP on BigQuery and Claude Desktop. Once we saw it answered quick questions without building reports, we decided to move it to Cloud Run to connect more media platforms.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6304,7 +6317,7 @@
       "idioma": "en",
       "alcance": "microcopy",
       "palabras": 5,
-      "texto": "Measure quality on real conversations.",
+      "texto": "Diagnose failures on real conversations",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6316,8 +6329,21 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "I led a review of 484 real conversations to find where answers failed and why.",
+      "palabras": 17,
+      "texto": "I analyzed 484 real chats to isolate recurring errors: visible technical text, empty answers and made-up data.",
+      "fuente": "src/data/cases-more.ts"
+    },
+    {
+      "id": "data/cases-more.ts:details.mcp.figures.0.v:en",
+      "par": "data/cases-more.ts:details.mcp.figures.0.v:es",
+      "pagina": "Caso mcp",
+      "url": "/en/projects/mcp/",
+      "seccion": "figures",
+      "tipo": "proyecto",
+      "idioma": "en",
+      "alcance": "microcopy",
+      "palabras": 2,
+      "texto": "70 ms",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6329,8 +6355,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "active users; most use it through MCP",
+      "palabras": 10,
+      "texto": "median latency of correct MCP responses; p95 of 3.7 s",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6341,9 +6367,9 @@
       "seccion": "figures",
       "tipo": "proyecto",
       "idioma": "en",
-      "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "admin dashboard, Oct 2026",
+      "alcance": "reescribir",
+      "palabras": 9,
+      "texto": "Cloud Run logs, 30 days to Nov 25, 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6382,7 +6408,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 52,
-      "texto": "It was hard at first: the idea was new and few people at the agency understood what happened inside. Once they did, it became easy to use. It runs in production on Cloud Run and is also used from Claude.ai through OAuth. In October 2026 the final version entered a hardening phase.",
+      "texto": "We left the server on Cloud Run, connected to Claude through OAuth, over six media platforms. To measure real quality, I analyzed 484 conversations and classified failures such as empty answers or made-up data. For correct responses, the service has a median latency of 70 milliseconds and a p95 of 3.7 seconds.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6446,8 +6472,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 59,
-      "texto": "I built v1 alone in 2025. In the current version, a developer on my team wrote about 80% of the code. I designed much of the app, created the issues and milestones, decided which features went in and contributed the DV360 provider and MCP authentication. I also worked on its migration as a PassportHub module and coordinated its QA.",
+      "palabras": 64,
+      "texto": "I built the 2025 first version alone. When we moved to the current version, a developer on my team took on most of the code. I stayed as co-technical owner: I set the scope of each release, designed the interface and wrote specific pieces such as MCP authentication and the DV360 integration. I was also in charge of the quality diagnosis on real conversations.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6797,8 +6823,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 9,
-      "texto": "La IA clasifica; el número lo lee el código.",
+      "palabras": 11,
+      "texto": "Separación entre el triage de Gemini y la validación del dato",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6810,8 +6836,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 34,
-      "texto": "Gemini hace el triage, revisa la claridad del reporte, lee las capturas y ubica el dato. Nunca devuelve el valor real: lo lee el código, y el código decide si se abre el issue.",
+      "palabras": 39,
+      "texto": "Puse a Gemini a clasificar el problema, revisar capturas y evaluar la claridad del reporte. La métrica real no la genera el modelo, sino que se consulta directo por código para decidir si se abre el issue en GitHub.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6927,8 +6953,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "reportes de 9 personas en Hopper",
+      "palabras": 17,
+      "texto": "notas reales que el clasificador de Hopper puso en la categoría esperada en una prueba a ciegas",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6939,9 +6965,9 @@
       "seccion": "figures",
       "tipo": "proyecto",
       "idioma": "es",
-      "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de Hopper, nov 2026",
+      "alcance": "reescribir",
+      "palabras": 8,
+      "texto": "prueba a ciegas con 16 notas reales, 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6966,8 +6992,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "para el análisis diario de SKU en un cliente de EPA; antes, un día completo",
+      "palabras": 12,
+      "texto": "para revisar SKU a diario en retail; antes tomaba un día entero",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6979,8 +7005,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "estimación propia, proyecto de SKU, 2026",
+      "palabras": 7,
+      "texto": "estimación propia, desarrollo conjunto de SKU, 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -6992,8 +7018,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 54,
-      "texto": "Hopper reemplazó la matriz de Excel y ya recibió 149 reportes de 9 personas. La IA hace el triage y la clasificación, y a mí me queda el fix. Además co-desarrollé el dashboard de Paid Media y eCommerce y el dashboard y ETL de SKU para clientes de EPA, con CI/CD a Cloud Run.",
+      "palabras": 63,
+      "texto": "Hopper sustituyó la matriz de Excel casi vacía que nos obligaba a tener una llamada por cada ronda de correcciones. El sistema captura el contexto, clasifica la falla y abre el issue en GitHub listo para resolverse. También co-desarrollé el dashboard de Paid Media y el ETL de SKU, que recortó el análisis diario de un día entero a una media hora estimada.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7044,8 +7070,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "Autor de Hopper y co-desarrollador de los dashboards.",
+      "palabras": 9,
+      "texto": "Autor único de Hopper y co-desarrollador de los dashboards.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7057,8 +7083,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 22,
-      "texto": "Hopper es mío de punta a punta. En los dashboards de Paid Media y de SKU trabajé con otras personas del equipo.",
+      "palabras": 24,
+      "texto": "Hopper lo diseñé y programé solo, desde la interfaz hasta el despliegue. En los dashboards de Paid Media y SKU colaboré con el equipo.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7409,7 +7435,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 6,
-      "texto": "AI classifies; code reads the number.",
+      "texto": "Gemini triages; code checks the figure",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7421,8 +7447,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "Gemini does the triage, checks the report’s clarity, reads screenshots and locates the figure. It never returns the real value: code reads it, and code decides whether an issue opens.",
+      "palabras": 34,
+      "texto": "I set Gemini to classify the problem, review screenshots and judge how clear the report is. The model never produces the real metric: code queries it directly to decide whether a GitHub issue opens.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7538,8 +7564,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "reports from 9 people in Hopper",
+      "palabras": 13,
+      "texto": "real notes Hopper’s classifier put in the expected category in a blind test",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7550,9 +7576,9 @@
       "seccion": "figures",
       "tipo": "proyecto",
       "idioma": "en",
-      "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "Hopper dashboard, Nov 2026",
+      "alcance": "reescribir",
+      "palabras": 7,
+      "texto": "blind test on 16 real notes, 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7577,8 +7603,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 13,
-      "texto": "for daily SKU analysis at one EPA client, down from a full day",
+      "palabras": 15,
+      "texto": "to review SKUs daily at a retail client; it used to take a full day",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7590,8 +7616,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "my own estimate, SKU project, 2026",
+      "palabras": 7,
+      "texto": "my own estimate, co-developed SKU project, 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7603,8 +7629,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 47,
-      "texto": "Hopper replaced the spreadsheet and has received 149 reports from 9 people. AI handles the triage and classification, and I’m left with the fix. I also co-developed the Paid Media and eCommerce dashboard and the SKU dashboard and ETL for EPA clients, with CI/CD to Cloud Run.",
+      "palabras": 57,
+      "texto": "Hopper replaced the nearly empty Excel matrix that forced us into a call for every round of fixes. It captures the context, classifies the failure and opens the GitHub issue ready to fix. I also co-developed the Paid Media dashboard and the SKU ETL, which cut daily analysis from a full day to an estimated half hour.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7655,8 +7681,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "Author of Hopper and co-developer of the dashboards.",
+      "palabras": 9,
+      "texto": "Sole author of Hopper and co-developer of the dashboards.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -7668,8 +7694,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 21,
-      "texto": "Hopper is mine end to end. On the Paid Media and SKU dashboards I worked with other people on the team.",
+      "palabras": 23,
+      "texto": "I designed and coded Hopper alone, from the interface to deployment. On the Paid Media and SKU dashboards I worked with the team.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -8110,8 +8136,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 29,
-      "texto": "El backend y la web están desplegados en Cloud Run y el crawler corre todos los días a las 5:00. La usaré para buscar mi próximo depa en 2027.",
+      "palabras": 37,
+      "texto": "El backend y la web ya están montados en Cloud Run y el crawler corre diario a las 5:00. La herramienta sigue en construcción y la voy a poner a prueba buscando mi propio depa en 2027.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -8617,8 +8643,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "The backend and web app are deployed on Cloud Run, and the crawler runs every day at 5:00. I’ll use it to find my next apartment in 2027.",
+      "palabras": 35,
+      "texto": "The backend and web app are up on Cloud Run, and the crawler runs daily at 5:00. It’s still being built, and I’ll put it to the test hunting for my own apartment in 2027.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -8812,8 +8838,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 33,
-      "texto": "Entras a buscar trabajo y te encuentras un feed de logros ajenos. Vocatio es una interfaz solo para buscar trabajo: encuentra vacantes, prepara el CV para cada una y da seguimiento al correo.",
+      "palabras": 42,
+      "texto": "LinkedIn está armado como red social y no como un espacio de trabajo para quien busca empleo, lo que vuelve el proceso lento y desgastante. Con Vocatio quise quitar el muro social y concentrarme en rastrear vacantes concretas y organizar las postulaciones.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9032,9 +9058,9 @@
       "seccion": "decisions",
       "tipo": "proyecto",
       "idioma": "es",
-      "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "Ningún bullet sin fuente.",
+      "alcance": "reescribir",
+      "palabras": 6,
+      "texto": "Validar cada bullet contra el expediente.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9124,8 +9150,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 27,
-      "texto": "El backend y la web están desplegados en Cloud Run y la ingesta corre dos veces al día. La usaré para encontrar vacantes que valgan la pena.",
+      "palabras": 31,
+      "texto": "Dejé el backend de agentes en Python y la PWA montados en Cloud Run con Firestore. Sigue en construcción, así que mi primera prueba real será usarlo para mis propias búsquedas.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9319,8 +9345,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 37,
-      "texto": "You go looking for a job and find a feed of other people’s wins. Vocatio is an interface just for job hunting: it finds openings, tailors the CV for each one and follows up on your inbox.",
+      "palabras": 42,
+      "texto": "LinkedIn is built as a social network, not as a workspace for people looking for a job, which makes the search slow and draining. With Vocatio I wanted to drop the social feed and focus on tracking specific openings and organizing applications.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9539,9 +9565,9 @@
       "seccion": "decisions",
       "tipo": "proyecto",
       "idioma": "en",
-      "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "No bullet without a source.",
+      "alcance": "reescribir",
+      "palabras": 6,
+      "texto": "Check every bullet against the record.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9631,8 +9657,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 24,
-      "texto": "The backend and web app are deployed on Cloud Run, and ingestion runs twice a day. I’ll use it to find openings worth pursuing.",
+      "palabras": 33,
+      "texto": "I have the Python agent backend and the PWA running on Cloud Run with Firestore. It’s still being built, so my first real test will be using it for my own job search.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9801,7 +9827,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 19,
-      "texto": "El CEO quería un solo lugar para gestionar prompts, scripts y automatizaciones, y ver cuándo y cómo se usan.",
+      "texto": "La dirección quería un solo lugar para gestionar prompts, scripts y automatizaciones, y ver cuándo y cómo se usan.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -9982,8 +10008,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "Cloud Run y Firestore, 0 USD al mes",
+      "palabras": 10,
+      "texto": "Cloud Run y Firestore, menos de 4 USD al mes",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10047,8 +10073,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 20,
-      "texto": "Con Cloud Run y Firestore la librería cuesta 0 USD al mes, así que no necesita presupuesto para seguir viva.",
+      "palabras": 24,
+      "texto": "Elegí Cloud Run y Firestore para que la herramienta se mantuviera sola; gasta menos de cuatro dólares al mes y no requiere presupuesto asignado.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10086,8 +10112,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "usuarios activos en los últimos 30 días",
+      "palabras": 12,
+      "texto": "personas distintas la han usado desde que abrió en noviembre de 2025",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10098,9 +10124,9 @@
       "seccion": "figures",
       "tipo": "proyecto",
       "idioma": "es",
-      "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de administración, nov 2026",
+      "alcance": "reescribir",
+      "palabras": 8,
+      "texto": "analítica de la Librería en Firestore, nov 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10112,8 +10138,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "recursos publicados entre prompts, automatizaciones y casos",
+      "palabras": 6,
+      "texto": "recursos publicados entre automatizaciones y prompts",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10164,8 +10190,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 29,
-      "texto": "Abrió en noviembre de 2025 para las 170 personas que tenía entonces la agencia, como primer entregable del programa de transformación con IA. Operarla cuesta 0 USD al mes.",
+      "palabras": 38,
+      "texto": "Abrió en noviembre de 2025 en una agencia de unas 200 personas. Desde entonces la han usado 190 personas distintas y reúne 44 recursos entre automatizaciones y prompts aprobados, con un costo menor a 4 USD al mes.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10333,8 +10359,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 19,
-      "texto": "The CEO wanted one place to manage prompts, scripts and automations, and to see when and how they’re used.",
+      "palabras": 18,
+      "texto": "Leadership wanted one place to manage prompts, scripts and automations, and to see when and how they’re used.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10515,8 +10541,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 8,
-      "texto": "Cloud Run and Firestore, 0 USD a month",
+      "palabras": 9,
+      "texto": "Cloud Run and Firestore, under 4 USD a month",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10580,8 +10606,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 20,
-      "texto": "On Cloud Run and Firestore the library costs 0 USD a month, so it needs no budget to stay alive.",
+      "palabras": 26,
+      "texto": "I picked Cloud Run and Firestore so the tool could run on its own; it costs under four dollars a month and needs no assigned budget.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10619,8 +10645,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "active users in the last 30 days",
+      "palabras": 11,
+      "texto": "different people have used it since it opened in November 2025",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10631,9 +10657,9 @@
       "seccion": "figures",
       "tipo": "proyecto",
       "idioma": "en",
-      "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "admin dashboard, Nov 2026",
+      "alcance": "reescribir",
+      "palabras": 6,
+      "texto": "Library analytics in Firestore, Nov 2026",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10645,8 +10671,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "published resources across prompts, automations and cases",
+      "palabras": 6,
+      "texto": "published resources across automations and prompts",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -10697,8 +10723,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "It opened in November 2025 to the 170 people then at the agency, as the first deliverable of the AI transformation program. It costs 0 USD a month to run.",
+      "palabras": 36,
+      "texto": "It opened in November 2025 at an agency of about 200 people. Since then 190 different people have used it, and it holds 44 approved resources across automations and prompts, at under 4 USD a month.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -11127,7 +11153,7 @@
       "idioma": "es",
       "alcance": "microcopy",
       "palabras": 5,
-      "texto": "Cada modelo lleva su precio.",
+      "texto": "Rechazar modelos sin precio registrado.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -11152,8 +11178,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 14,
-      "texto": "La versión 1.0 salió en octubre de 2026 y Iterum ya corre sobre ella.",
+      "palabras": 18,
+      "texto": "Cerré la versión 1.0.0 en octubre de 2026; Iterum ya corre sobre ella para registrar costos y evals.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -11580,9 +11606,9 @@
       "seccion": "decisions",
       "tipo": "proyecto",
       "idioma": "en",
-      "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "Every model carries its price.",
+      "alcance": "reescribir",
+      "palabras": 6,
+      "texto": "Reject models with no registered price.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -11607,8 +11633,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "Version 1.0 shipped in October 2026, and Iterum already runs on it.",
+      "palabras": 17,
+      "texto": "I closed version 1.0.0 in October 2026; Iterum already runs on it to track costs and evals.",
       "fuente": "src/data/cases-more.ts"
     },
     {
@@ -12166,8 +12192,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 38,
-      "texto": "Einstein quedó desplegado, con chat con citas y conector MCP, y hoy es uno de los OKR de EPA. En septiembre de 2026 se quitaron los roles y el flujo de aprobación para simplificar el modelo de permisos.",
+      "palabras": 55,
+      "texto": "Einstein quedó en producción con conector MCP y chat con citas, y hoy es uno de los OKR de EPA. La primera versión no se usó: seguíamos con nuestras notas en Obsidian. En septiembre de 2026 quitamos los roles y el flujo de aprobación para que todo sea personal salvo lo que cada quien publique.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -12231,8 +12257,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "Definí arquitectura, permisos y roadmap; lo construyó un desarrollador de mi equipo.",
+      "palabras": 16,
+      "texto": "Definí arquitectura y roadmap como product owner; lo construyó y desplegó un desarrollador de mi equipo.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -12725,8 +12751,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 31,
-      "texto": "Einstein shipped, with cited chat and an MCP connector, and today it’s one of EPA’s OKRs. In September 2026 roles and the approval flow were removed to simplify the permission model.",
+      "palabras": 47,
+      "texto": "Einstein went into production with an MCP connector and cited chat, and today it’s one of EPA’s OKRs. The first version went unused: we kept our notes in Obsidian. In September 2026 we removed roles and the approval flow so everything is personal unless someone publishes it.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -12790,8 +12816,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 14,
-      "texto": "I set the architecture, permissions and roadmap; a developer on my team built it.",
+      "palabras": 18,
+      "texto": "I set the architecture and roadmap as product owner; a developer on my team built and deployed it.",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -12881,8 +12907,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "Iterum: una propuesta, de principio a fin",
+      "palabras": 8,
+      "texto": "Iterum: cómo se genera y revisa una propuesta",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -13401,8 +13427,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 6,
-      "texto": "Iterum: one proposal, start to finish",
+      "palabras": 8,
+      "texto": "Iterum: how a proposal is generated and reviewed",
       "fuente": "src/data/cases.ts"
     },
     {
@@ -14089,8 +14115,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "Apps que hago después del trabajo, con la IA como núcleo y la app alrededor.",
+      "palabras": 16,
+      "texto": "Herramientas que desarrollo fuera del trabajo para resolver viajes, vivienda y empleo con equipos de agentes.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14103,7 +14129,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 16,
-      "texto": "Apps I build after work, with AI at the core and the app built around it.",
+      "texto": "Tools I build outside work to handle travel, housing and job hunting with teams of agents.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14297,8 +14323,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 26,
-      "texto": "Co-desarrollado, con CI/CD a Cloud Run. En un cliente, el análisis diario de SKU pasó de un día completo a unos 30 minutos, según mi estimación.",
+      "palabras": 29,
+      "texto": "Dashboard y ETL co-desarrollados con CI/CD a Cloud Run. En un cliente de retail, estimo que el análisis diario de SKU pasó de un día a unos 30 minutos.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14310,8 +14336,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 24,
-      "texto": "Co-developed, with CI/CD to Cloud Run. For one client, daily SKU analysis went from a full day to about 30 minutes, by my estimate.",
+      "palabras": 27,
+      "texto": "Dashboard and ETL co-developed with CI/CD to Cloud Run. For a retail client, I estimate daily SKU analysis went from a full day to about 30 minutes.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14350,7 +14376,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 29,
-      "texto": "Lo lideró el gerente de Desarrollo. Participé en la UX, en decidir qué features salían y en la coordinación de QA, y lideré la migración de Osaka como módulo.",
+      "texto": "El proyecto lo encabezó el gerente de Desarrollo. Colaboré en UX, alcance y pruebas, y dirigí la migración de Osaka a Hono para integrarlo como módulo MCP de medios.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14362,8 +14388,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "Led by the head of Development. I worked on the UX, on deciding which features shipped and on coordinating QA, and I led the migration of Osaka as a module.",
+      "palabras": 26,
+      "texto": "Led by the head of Development. I worked on UX, scope and testing, and led the migration of Osaka to Hono as the media MCP module.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14453,8 +14479,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 24,
-      "texto": "Project lead: AI Score, plan de 90 días y la propuesta de EPA Labs. Impulsé la migración de la agencia de OpenAI a Claude.",
+      "palabras": 30,
+      "texto": "Fui project lead del plan de 90 días y propuse a la dirección cambiar OpenAI por Claude: migramos las cuentas de la agencia y dimos licencias Team a los gerentes.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14466,8 +14492,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 21,
-      "texto": "Project lead: AI Score, a 90-day plan and the EPA Labs proposal. I pushed the agency’s move from OpenAI to Claude.",
+      "palabras": 31,
+      "texto": "I was project lead of the 90-day plan and proposed to leadership that we switch from OpenAI to Claude: we migrated the agency’s accounts and gave Team licenses to the managers.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14557,8 +14583,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "La primera herramienta de IA generativa de la agencia: un add-on de Sheets que redacta copies por medio con Gemini o Claude vía Vertex AI.",
+      "palabras": 29,
+      "texto": "Fue mi primera herramienta con IA en la agencia, un add-on de Sheets para generar copies con Gemini o Claude vía Vertex AI. Se usó poco y terminó abandonada.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14570,8 +14596,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 22,
-      "texto": "The agency’s first generative AI tool: a Sheets add-on that writes ad copy per channel with Gemini or Claude on Vertex AI.",
+      "palabras": 29,
+      "texto": "My first AI tool at the agency, a Sheets add-on to generate ad copy with Gemini or Claude on Vertex AI. It saw little use and was eventually dropped.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14765,8 +14791,8 @@
       "tipo": "proyecto",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "La base de medios de la agencia en BigQuery; además colaboré en la creación de un reemplazo interno de Supermetrics. De ahí salió la plataforma de datos actual.",
+      "palabras": 32,
+      "texto": "Diseñé la base de datos de medios de la agencia en BigQuery junto con un add-on de Sheets para consultarla, y colaboré en el reemplazo interno de Supermetrics del que nació Pitágoras.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -14778,8 +14804,8 @@
       "tipo": "proyecto",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 20,
-      "texto": "The agency’s media database on BigQuery; I also helped build an in-house Supermetrics replacement. Today’s data platform grew from it.",
+      "palabras": 27,
+      "texto": "I designed the agency’s media database on BigQuery along with a Sheets add-on to query it, and helped build the in-house Supermetrics replacement that Pitágoras grew from.",
       "fuente": "src/data/fronts.ts"
     },
     {
@@ -15199,6 +15225,20 @@
       "fuente": "src/data/fronts.ts"
     },
     {
+      "id": "data/fronts.ts:numbers.0.v:es",
+      "par": "data/fronts.ts:numbers.0.v:en",
+      "pagina": "Inicio · cifras",
+      "url": "/",
+      "seccion": "cifra 0",
+      "tipo": "perfil",
+      "idioma": "es",
+      "alcance": "microcopy",
+      "palabras": 2,
+      "texto": "70 ms",
+      "fuente": "src/data/fronts.ts",
+      "contexto": "Cifra en grande: 70 ms · fuente: undefined"
+    },
+    {
       "id": "data/fronts.ts:numbers.0.l:es",
       "par": "data/fronts.ts:numbers.0.l:en",
       "pagina": "Inicio · cifras",
@@ -15207,10 +15247,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "usuarios activos de Osaka, el servidor MCP de medios; casi todos lo usan vía MCP",
+      "palabras": 17,
+      "texto": "de mediana en las respuestas correctas de Osaka, el servidor MCP de medios; p95 de 3.7 s",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 47 · fuente: panel de administración, oct 2026"
+      "contexto": "Cifra en grande: 70 ms · fuente: logs de Cloud Run, 30 días al 25 nov 2026"
     },
     {
       "id": "data/fronts.ts:numbers.0.l:en",
@@ -15221,10 +15261,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 13,
-      "texto": "active users of Osaka, the media MCP server; most use it through MCP",
+      "palabras": 14,
+      "texto": "median for correct responses from Osaka, the media MCP server; p95 of 3.7 s",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 47 · fuente: admin dashboard, Oct 2026"
+      "contexto": "Cifra en grande: 70 ms · fuente: Cloud Run logs, 30 days to Nov 25, 2026"
     },
     {
       "id": "data/fronts.ts:numbers.0.source:es",
@@ -15235,10 +15275,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de administración, oct 2026",
+      "palabras": 10,
+      "texto": "logs de Cloud Run, 30 días al 25 nov 2026",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 47 · fuente: panel de administración, oct 2026"
+      "contexto": "Cifra en grande: 70 ms · fuente: logs de Cloud Run, 30 días al 25 nov 2026"
     },
     {
       "id": "data/fronts.ts:numbers.0.source:en",
@@ -15249,10 +15289,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "admin dashboard, Oct 2026",
+      "palabras": 9,
+      "texto": "Cloud Run logs, 30 days to Nov 25, 2026",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 47 · fuente: admin dashboard, Oct 2026"
+      "contexto": "Cifra en grande: 70 ms · fuente: Cloud Run logs, 30 days to Nov 25, 2026"
     },
     {
       "id": "data/fronts.ts:numbers.1.l:es",
@@ -15263,10 +15303,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 15,
-      "texto": "personas usaron la Librería de Prompts en los últimos 30 días, con 44 recursos publicados",
+      "palabras": 14,
+      "texto": "personas distintas han usado la Librería de Prompts en una agencia de unas 200",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 38 · fuente: panel de administración, nov 2026"
+      "contexto": "Cifra en grande: 190 · fuente: analítica de la Librería en Firestore, nov 2026"
     },
     {
       "id": "data/fronts.ts:numbers.1.l:en",
@@ -15277,10 +15317,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 14,
-      "texto": "people used the Prompt Library in the last 30 days, with 44 published resources",
+      "palabras": 13,
+      "texto": "different people have used the Prompt Library, in an agency of about 200",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 38 · fuente: admin dashboard, Nov 2026"
+      "contexto": "Cifra en grande: 190 · fuente: Library analytics in Firestore, Nov 2026"
     },
     {
       "id": "data/fronts.ts:numbers.1.source:es",
@@ -15291,10 +15331,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "panel de administración, nov 2026",
+      "palabras": 8,
+      "texto": "analítica de la Librería en Firestore, nov 2026",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 38 · fuente: panel de administración, nov 2026"
+      "contexto": "Cifra en grande: 190 · fuente: analítica de la Librería en Firestore, nov 2026"
     },
     {
       "id": "data/fronts.ts:numbers.1.source:en",
@@ -15305,10 +15345,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "admin dashboard, Nov 2026",
+      "palabras": 6,
+      "texto": "Library analytics in Firestore, Nov 2026",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 38 · fuente: admin dashboard, Nov 2026"
+      "contexto": "Cifra en grande: 190 · fuente: Library analytics in Firestore, Nov 2026"
     },
     {
       "id": "data/fronts.ts:numbers.2.l:es",
@@ -15319,10 +15359,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 19,
-      "texto": "conversaciones reales de Osaka revisadas en un diagnóstico que lideré, para encontrar dónde fallaban las respuestas y por qué",
+      "palabras": 27,
+      "texto": "conversaciones reales de Osaka que analicé en el diagnóstico de calidad; las fallas principales fueron cálculos que el modelo hacía por su cuenta y errores de interfaz",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 484 · fuente: panel de administración de Osaka, oct 2026"
+      "contexto": "Cifra en grande: 484 · fuente: diagnóstico de calidad de Osaka, 2026"
     },
     {
       "id": "data/fronts.ts:numbers.2.l:en",
@@ -15333,10 +15373,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "real Osaka conversations reviewed in a diagnosis I led, to find where answers failed and why",
+      "palabras": 23,
+      "texto": "real Osaka conversations I analyzed in the quality diagnosis; the main failures were the model doing math on its own and interface errors",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 484 · fuente: Osaka admin dashboard, Oct 2026"
+      "contexto": "Cifra en grande: 484 · fuente: Osaka quality diagnosis, 2026"
     },
     {
       "id": "data/fronts.ts:numbers.2.source:es",
@@ -15347,10 +15387,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "microcopy",
-      "palabras": 7,
-      "texto": "panel de administración de Osaka, oct 2026",
+      "palabras": 6,
+      "texto": "diagnóstico de calidad de Osaka, 2026",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 484 · fuente: panel de administración de Osaka, oct 2026"
+      "contexto": "Cifra en grande: 484 · fuente: diagnóstico de calidad de Osaka, 2026"
     },
     {
       "id": "data/fronts.ts:numbers.2.source:en",
@@ -15361,10 +15401,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "Osaka admin dashboard, Oct 2026",
+      "palabras": 4,
+      "texto": "Osaka quality diagnosis, 2026",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 484 · fuente: Osaka admin dashboard, Oct 2026"
+      "contexto": "Cifra en grande: 484 · fuente: Osaka quality diagnosis, 2026"
     },
     {
       "id": "data/fronts.ts:numbers.3.l:es",
@@ -15375,10 +15415,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 17,
-      "texto": "notas reales que Hopper clasificó igual que yo en su primera prueba; las otras 2 eran ambiguas",
+      "palabras": 18,
+      "texto": "notas reales clasificadas igual que el resultado esperado en la prueba a ciegas; las otras 2 eran ambiguas.",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 14/16 · fuente: prueba propia con 16 notas reales"
+      "contexto": "Cifra en grande: 14/16 · fuente: prueba a ciegas con 16 notas reales"
     },
     {
       "id": "data/fronts.ts:numbers.3.l:en",
@@ -15389,10 +15429,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 17,
-      "texto": "real notes Hopper classified the way I would in its first test; the other 2 were ambiguous",
+      "palabras": 14,
+      "texto": "real notes classified as expected in the blind test; the other 2 were ambiguous.",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 14/16 · fuente: my own test on 16 real notes"
+      "contexto": "Cifra en grande: 14/16 · fuente: blind test on 16 real notes"
     },
     {
       "id": "data/fronts.ts:numbers.3.source:es",
@@ -15403,10 +15443,10 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "microcopy",
-      "palabras": 6,
-      "texto": "prueba propia con 16 notas reales",
+      "palabras": 7,
+      "texto": "prueba a ciegas con 16 notas reales",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 14/16 · fuente: prueba propia con 16 notas reales"
+      "contexto": "Cifra en grande: 14/16 · fuente: prueba a ciegas con 16 notas reales"
     },
     {
       "id": "data/fronts.ts:numbers.3.source:en",
@@ -15417,10 +15457,10 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "microcopy",
-      "palabras": 7,
-      "texto": "my own test on 16 real notes",
+      "palabras": 6,
+      "texto": "blind test on 16 real notes",
       "fuente": "src/data/fronts.ts",
-      "contexto": "Cifra en grande: 14/16 · fuente: my own test on 16 real notes"
+      "contexto": "Cifra en grande: 14/16 · fuente: blind test on 16 real notes"
     },
     {
       "id": "data/fronts.ts:authorship.built.title:es",
@@ -15483,8 +15523,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 13,
-      "texto": "Diseño, código y despliegue. 38 personas la usaron en los últimos 30 días.",
+      "palabras": 15,
+      "texto": "Diseño, código y despliegue. La han usado 190 personas de unas 200 en la agencia.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo construí yo: Librería de Prompts"
     },
@@ -15497,8 +15537,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 13,
-      "texto": "Design, code and deployment. 38 people used it in the last 30 days.",
+      "palabras": 15,
+      "texto": "Design, code and deployment. 190 people at an agency of about 200 have used it.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I built it: Prompt Library"
     },
@@ -15537,8 +15577,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 10,
-      "texto": "Mío de punta a punta: 149 reportes de 9 personas.",
+      "palabras": 12,
+      "texto": "Autor único: sustituyó un Excel casi vacío por issues estructurados en GitHub.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo construí yo: Hopper"
     },
@@ -15551,8 +15591,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 9,
-      "texto": "Mine end to end: 149 reports from 9 people.",
+      "palabras": 12,
+      "texto": "Sole author: it replaced a nearly empty spreadsheet with structured GitHub issues.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I built it: Hopper"
     },
@@ -15591,8 +15631,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "La hice solo en 2025. En la actual aporté el proveedor de DV360 y la autenticación del MCP.",
+      "palabras": 22,
+      "texto": "La armé solo en 2025. En la versión actual sumé DV360, la autenticación del MCP y el diagnóstico de 484 conversaciones reales.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo construí yo: Osaka, primera versión"
     },
@@ -15605,8 +15645,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "I built it alone in 2025. In the current one I contributed the DV360 provider and MCP authentication.",
+      "palabras": 22,
+      "texto": "I built it alone in 2025. In the current version I added DV360, MCP authentication and the diagnosis of 484 real conversations.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I built it: Osaka, first version"
     },
@@ -15699,8 +15739,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 19,
-      "texto": "Uno entregaba citas en una demo en vivo ante 30 personas; el otro responde con voz en Google Meet.",
+      "palabras": 23,
+      "texto": "Uno contrastaba respuestas con y sin optimización de marca en una demo interactiva; el otro busca en notas curadas para hablar en Meet.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo construí yo: Dos RAG: la demo de GEO y Doppel"
     },
@@ -15713,8 +15753,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "One returned citations in a live demo for 30 people; the other answers by voice in Google Meet.",
+      "palabras": 21,
+      "texto": "One compared answers with and without brand optimization in an interactive demo; the other searches curated notes to speak in Meet.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I built it: Two RAG systems: the GEO demo and Doppel"
     },
@@ -15833,8 +15873,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "Product owner: diseñé buena parte de la app y decidí qué features entraban. Un desarrollador de mi equipo escribió cerca del 80 % del código.",
+      "palabras": 26,
+      "texto": "Fui co-dueño técnico: diseñé la interfaz, resolví la autenticación del MCP y evalué 484 conversaciones reales. Un desarrollador de mi equipo programó casi todo el backend.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo dirigí: Osaka en producción"
     },
@@ -15848,7 +15888,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 25,
-      "texto": "Product owner: I designed much of the app and decided which features went in. A developer on my team wrote about 80% of the code.",
+      "texto": "Co-technical owner: I designed the interface, built MCP authentication and evaluated 484 real conversations. A developer on my team wrote nearly all of the backend.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I led it: Osaka in production"
     },
@@ -15887,8 +15927,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 14,
-      "texto": "Product owner: definí arquitectura, permisos y roadmap. Lo construyó un desarrollador de mi equipo.",
+      "palabras": 19,
+      "texto": "Product owner: definí arquitectura y roadmap. Lo programó un desarrollador de mi equipo y hoy corre con conector MCP.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo dirigí: Einstein"
     },
@@ -15901,8 +15941,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "Product owner: I set the architecture, permissions and roadmap. A developer on my team built it.",
+      "palabras": 23,
+      "texto": "Product owner: I set the architecture and roadmap. A developer on my team built it, and today it runs with an MCP connector.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I led it: Einstein"
     },
@@ -15941,8 +15981,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 10,
-      "texto": "La lideré con el equipo de desarrollo: 5 personas, conmigo.",
+      "palabras": 12,
+      "texto": "Lideré la migración a Hono y TypeScript con cuatro compañeros de desarrollo.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo dirigí: Migración de Osaka a PassportHub"
     },
@@ -15955,8 +15995,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 11,
-      "texto": "I led it with the development team: 5 people, including me.",
+      "palabras": 13,
+      "texto": "I led the migration to Hono and TypeScript with four colleagues from development.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I led it: Migrating Osaka to PassportHub"
     },
@@ -15995,8 +16035,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 11,
-      "texto": "Lideré un equipo de varias áreas: CRO, medición y dirección general.",
+      "palabras": 16,
+      "texto": "Coordiné un equipo de CRO, medición y dirección general en una consultoría para un cliente regional.",
       "fuente": "src/data/fronts.ts",
       "contexto": "Lo dirigí: Consultoría para un cliente regional"
     },
@@ -16009,8 +16049,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 11,
-      "texto": "I led a cross-functional team: CRO, measurement and the CEO’s office.",
+      "palabras": 19,
+      "texto": "I coordinated a team from CRO, measurement and the CEO’s office on a consulting project for a regional client.",
       "fuente": "src/data/fronts.ts",
       "contexto": "I led it: Consulting project for a regional client"
     },
@@ -16284,7 +16324,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 54,
-      "texto": "Hoy soy AI & Automation Lead en EPA.Digital, una agencia de unas 200 personas. He liderado equipos de desarrollo, CRO y medición en proyectos específicos y soy product owner de productos internos como Osaka, Einstein y la Librería de Prompts. Por gusto, después del trabajo, hago apps con agentes; algunas están en este portafolio.",
+      "texto": "Hoy trabajo como AI & Automation Lead en EPA.Digital, una agencia de unas 200 personas. Dirijo a un desarrollador, soy co-dueño técnico de Osaka (nuestro servidor MCP de medios) y product owner de herramientas internas como Einstein y la Librería de Prompts. Después del trabajo construyo sistemas con agentes; algunos están en este portafolio.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16296,8 +16336,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 70,
-      "texto": "Mis apps las hago en Claude Code y Claude Design. La parte que más disfruto es el diseño: rebotar ideas para decidir qué entra y qué no, siempre con dos pilares, la IA como núcleo y la experiencia de uso. Ahí aprendí algo que en EPA no: sacar una app de principio a fin sin coordinar con otro equipo, siendo yo el primer usuario, y después probarla con usuarios beta.",
+      "palabras": 67,
+      "texto": "Mis proyectos personales los trabajo en Claude Code y Claude Design. Lo que más me entretiene es el diseño conceptual, rebotar ideas con el modelo para definir qué funciones entran y armar agentes que cooperen entre sí. Al desarrollarlos por mi cuenta aprendí a construir una aplicación completa sin depender de otros equipos, usándola yo primero para resolver mis propias necesidades antes de pasarla a usuarios beta.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16557,7 +16597,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 53,
-      "texto": "Today I’m AI & Automation Lead at EPA.Digital, an agency of about 200 people. I’ve led development, CRO and measurement teams on specific projects and I’m product owner of internal products such as Osaka, Einstein and the Prompt Library. For fun, after work, I build agent apps; a few are in this portfolio.",
+      "texto": "Today I work as AI & Automation Lead at EPA.Digital, an agency of about 200 people. I lead one developer, I’m co-technical owner of Osaka (our media MCP server) and product owner of internal tools such as Einstein and the Prompt Library. After work I build agent systems; some are in this portfolio.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16569,8 +16609,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 71,
-      "texto": "I build my apps in Claude Code and Claude Design. The part I enjoy most is design: bouncing ideas around to decide what goes in and what doesn’t, always on two pillars, AI at the core and the user experience. That’s where I learned something EPA didn’t teach me: shipping an app end to end without coordinating with another team, as its first user, and then testing it with beta users.",
+      "palabras": 67,
+      "texto": "I work on my personal projects in Claude Code and Claude Design. What I enjoy most is the concept design: bouncing ideas off the model to decide which features go in and building agents that work together. Building them on my own taught me to ship a complete app without depending on other teams, using it first for my own needs before handing it to beta users.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16803,8 +16843,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 45,
-      "texto": "Lidero la adopción de IA en la agencia: construyo y opero los sistemas que usan los equipos de cuentas, dirijo a un desarrollador de IA y asesoro a Desarrollo, Medición, Ciencia de Datos y UX. Trabajo con la dirección general en las iniciativas «IA first».",
+      "palabras": 48,
+      "texto": "En la agencia me encargo de diseñar y operar las herramientas de IA para los equipos de cuentas. Dirijo a un desarrollador, soy product owner de Einstein y la Librería de Prompts, y apoyo a Desarrollo, Medición y Ciencia de Datos cuando necesitan integrar modelos sobre Google Cloud.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16816,8 +16856,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 39,
-      "texto": "I lead AI adoption at the agency: I build and run the systems account teams use, lead one AI developer and advise Development, Measurement, Data Science and UX. I work with the CEO’s office on its “AI first” initiatives.",
+      "palabras": 43,
+      "texto": "At the agency I design and run the AI tools for account teams. I lead one developer, I’m product owner of Einstein and the Prompt Library, and I support Development, Measurement and Data Science when they need to integrate models on Google Cloud.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16829,8 +16869,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 40,
-      "texto": "Osaka, el servidor MCP de medios: hice la primera versión en 2025 y hoy soy product owner de la de producción, un asistente agéntico sobre Meta, Google Ads, GA4, TikTok, Bing y DV360 en Cloud Run, con 47 usuarios activos.",
+      "palabras": 48,
+      "texto": "Osaka, el servidor MCP de medios: desarrollé la primera versión en 2025 y hoy soy co-dueño técnico de la versión en Cloud Run. Conecta seis plataformas (Google Ads, Meta, GA4, TikTok, Bing y DV360) con Claude vía OAuth, y lideré el diagnóstico de calidad sobre 484 conversaciones reales.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16842,8 +16882,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 39,
-      "texto": "Librería de Prompts: la diseñé y la construí (Next.js, Firestore, Cloud Run) y se abrió a las 170 personas que tenía entonces EPA. En los últimos 30 días la usaron 38 personas, con 0 USD al mes de operación.",
+      "palabras": 42,
+      "texto": "Librería de Prompts: diseñé y programé una app en Next.js, Firestore y Cloud Run para dejar de guardar prompts en chats individuales. Desde que abrió en noviembre de 2025, 190 personas de la agencia han usado o copiado sus 44 recursos publicados.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16855,8 +16895,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "Product owner de Einstein, la base de conocimiento con RAG y conector MCP de la agencia.",
+      "palabras": 26,
+      "texto": "Product owner de Einstein, la base de conocimiento con RAG y conector MCP de la agencia: definí la arquitectura y simplifiqué los permisos para compartir notas.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16868,8 +16908,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 33,
-      "texto": "Hopper: un portal de QA para dashboards. Cada bug me costaba una llamada; ahora la IA hace el triage y la clasificación, y abre un issue priorizado en GitHub listo para el fix.",
+      "palabras": 37,
+      "texto": "Hopper: portal de QA para dashboards. Antes cada ronda dependía de llamadas y un Excel casi vacío; construí un flujo en Next.js con Gemini que valida el contexto contra datos reales y abre issues priorizados en GitHub.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16881,8 +16921,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "Dashboard y ETL de SKU para clientes de EPA, co-desarrollado: en un cliente, el análisis diario pasó de un día completo a unos 30 minutos, según mi estimación.",
+      "palabras": 32,
+      "texto": "Co-desarrollé el dashboard y el ETL de SKU con despliegue en Cloud Run. En un cliente de retail, estimo que redujo la revisión diaria de un día entero a unos 30 minutos.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16894,8 +16934,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "Plugins de Claude Code para dashboards: el marketplace de la agencia, con stack cerrado, convenciones de BigQuery, despliegue a Cloud Run y guardrails de seguridad.",
+      "palabras": 26,
+      "texto": "Creé el marketplace interno de plugins de Claude Code: fijé un stack cerrado para dashboards, convenciones de BigQuery, despliegue a Cloud Run y guardrails de seguridad.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16920,8 +16960,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 40,
-      "texto": "Osaka, the media MCP server: I built the first version in 2025 and now I’m product owner of the production one, an agentic assistant over Meta, Google Ads, GA4, TikTok, Bing and DV360 on Cloud Run, with 47 active users.",
+      "palabras": 48,
+      "texto": "Osaka, the media MCP server: I built the first version in 2025 and I’m now co-technical owner of the Cloud Run version. It connects six platforms (Google Ads, Meta, GA4, TikTok, Bing and DV360) to Claude through OAuth, and I led the quality diagnosis over 484 real conversations.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16933,8 +16973,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 39,
-      "texto": "Prompt Library: I designed and built it (Next.js, Firestore, Cloud Run) and it opened to the 170 people EPA had at the time. In the last 30 days 38 people used it, at 0 USD a month to run.",
+      "palabras": 41,
+      "texto": "Prompt Library: I designed and coded an app on Next.js, Firestore and Cloud Run so prompts would stop living in individual chats. Since it opened in November 2025, 190 people at the agency have used or copied its 44 published resources.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16946,8 +16986,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 13,
-      "texto": "Product owner of Einstein, the agency’s RAG knowledge base with an MCP connector.",
+      "palabras": 23,
+      "texto": "Product owner of Einstein, the agency’s RAG knowledge base with an MCP connector: I set the architecture and simplified permissions for sharing notes.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16959,8 +16999,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 31,
-      "texto": "Hopper: a QA portal for dashboards. Every bug used to cost me a call; now AI does the triage and classification and opens a prioritized GitHub issue, ready for the fix.",
+      "palabras": 38,
+      "texto": "Hopper: a QA portal for dashboards. Every round used to depend on calls and a nearly empty spreadsheet; I built a flow on Next.js with Gemini that checks the context against real data and opens prioritized GitHub issues.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16972,8 +17012,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "SKU dashboard and ETL for EPA clients, co-developed: for one client, daily analysis went from a full day to about 30 minutes, by my estimate.",
+      "palabras": 30,
+      "texto": "I co-developed the SKU dashboard and ETL, deployed on Cloud Run. For a retail client, I estimate it cut the daily review from a full day to about 30 minutes.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -16985,8 +17025,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 20,
-      "texto": "Claude Code plugins for dashboards: the agency’s marketplace, with a fixed stack, BigQuery conventions, Cloud Run deployment and security guardrails.",
+      "palabras": 21,
+      "texto": "I created the internal Claude Code plugin marketplace: a fixed stack for dashboards, BigQuery conventions, Cloud Run deployment and security guardrails.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -17089,8 +17129,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "Diseñé la base de datos de medios de la agencia en BigQuery y colaboré en la creación de un reemplazo interno de Supermetrics, origen de la plataforma de datos actual.",
+      "palabras": 35,
+      "texto": "Diseñé en BigQuery la base de datos central de medios y un add-on de Sheets para consultarla. Colaboré con Apps Script y Cloud Functions en el reemplazo interno de Supermetrics que dio pie a Pitágoras.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -17115,8 +17155,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 23,
-      "texto": "Estandaricé los análisis para clientes en R y Quarto: auditorías de UX móvil, competitividad de precios y clustering de productos de Performance Max.",
+      "palabras": 29,
+      "texto": "Armé una plantilla en R y Quarto para estandarizar reportes a clientes: auditorías de UX móvil, estudios de precios y clustering de productos en Performance Max validados con GA4.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -17154,8 +17194,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 20,
-      "texto": "Designed the agency’s media database on BigQuery and helped build an in-house Supermetrics replacement, the origin of today’s data platform.",
+      "palabras": 30,
+      "texto": "Designed the central media database on BigQuery and a Sheets add-on to query it. Helped build, with Apps Script and Cloud Functions, the in-house Supermetrics replacement that led to Pitágoras.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -17180,8 +17220,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 17,
-      "texto": "Standardized client analyses in R and Quarto: mobile UX audits, price competitiveness and Performance Max product clustering.",
+      "palabras": 23,
+      "texto": "Built an R and Quarto template to standardize client reports: mobile UX audits, price studies and Performance Max product clustering validated with GA4.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -17271,8 +17311,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 49,
-      "texto": "Creé y lideré el programa de optimización de conversión con un equipo de tres (UX, desarrollo y análisis). Después trabajé con la Dirección de Marketing en CRO y análisis de datos: KPIs de mercado y reportes automatizados con R y Google Sheets. De ahí salió la gerencia de datos.",
+      "palabras": 55,
+      "texto": "Armé el programa de optimización de conversión con un equipo de tres personas: UX, desarrollo y análisis. Evaluábamos embudos en Google Analytics y corríamos pruebas A/B abriendo las hipótesis al equipo. Luego pasé a trabajar con la Dirección de Marketing automatizando reportes con R y Google Sheets, camino que llevó a la gerencia de datos.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -17284,8 +17324,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 45,
-      "texto": "Created and led the conversion optimization program with a team of three (UX, development and analysis). Later I worked with the Marketing Director on CRO and data analysis: market KPIs and automated reports with R and Google Sheets. That led to the data manager role.",
+      "palabras": 59,
+      "texto": "I set up the conversion optimization program with a team of three: UX, development and analysis. We evaluated funnels in Google Analytics and ran A/B tests with the hypotheses open to the team. Then I moved on to work with the Marketing Director automating reports with R and Google Sheets, the path that led to the data manager role.",
       "fuente": "src/data/about.ts"
     },
     {
@@ -18206,9 +18246,9 @@
       "seccion": "liderazgo · migracion",
       "tipo": "perfil",
       "idioma": "es",
-      "alcance": "reescribir",
-      "palabras": 7,
-      "texto": "Equipo de desarrollo de 5 personas, conmigo",
+      "alcance": "microcopy",
+      "palabras": 5,
+      "texto": "5 personas de desarrollo, incluyéndome",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18221,7 +18261,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 6,
-      "texto": "Development team of 5, including me",
+      "texto": "5 people from development, including me",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18233,8 +18273,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 34,
-      "texto": "Osaka pasó a ser un módulo dentro de PassportHub. Lideré la migración con todo el equipo de desarrollo y la coordiné de punta a punta. La plataforma PassportHub la lideró el gerente de Desarrollo.",
+      "palabras": 28,
+      "texto": "Integramos Osaka como módulo dentro de PassportHub, en Hono y TypeScript. Lideré la migración con el equipo de desarrollo; la plataforma PassportHub la lideró el gerente de Desarrollo.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18246,8 +18286,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 32,
-      "texto": "Osaka became a module inside PassportHub. I led the migration with the whole development team and coordinated it end to end. The PassportHub platform itself was led by the head of Development.",
+      "palabras": 30,
+      "texto": "We integrated Osaka as a module inside PassportHub, in Hono and TypeScript. I led the migration with the development team; the PassportHub platform was led by the head of Development.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18286,7 +18326,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 14,
-      "texto": "Equipo de varias áreas: 2 de CRO, 1 de medición y la dirección general",
+      "texto": "Equipo de cuatro perfiles: dos en CRO, uno en medición y la dirección general",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18298,8 +18338,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "Cross-functional team: 2 from CRO, 1 from measurement and the CEO’s office",
+      "palabras": 14,
+      "texto": "Team of four roles: two from CRO, one from measurement and the CEO’s office",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18311,8 +18351,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 18,
-      "texto": "Lideré un equipo de varias áreas en una consultoría que la agencia le vendió a un cliente regional.",
+      "palabras": 15,
+      "texto": "Coordiné este equipo en una consultoría que la agencia le vendió a un cliente regional.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18324,8 +18364,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 16,
-      "texto": "I led a cross-functional team on a consulting project the agency sold to a regional client.",
+      "palabras": 15,
+      "texto": "I coordinated this team on a consulting project the agency sold to a regional client.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18389,8 +18429,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 26,
-      "texto": "Lideré la investigación original del servidor MCP que hoy es Osaka, con personas de distintas áreas de datos. Después programé solo la primera versión, en 2025.",
+      "palabras": 31,
+      "texto": "Lideré la investigación original, con personas de distintas áreas de datos, y programé solo la primera versión en 2025 con FastMCP y BigQuery: la base de lo que hoy es Osaka.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18402,8 +18442,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 29,
-      "texto": "I led the original research on the MCP server that is now Osaka, with people from different data teams. I then wrote the first version by myself, in 2025.",
+      "palabras": 30,
+      "texto": "I led the original research, with people from different data teams, and wrote the first version alone in 2025 with FastMCP and BigQuery: the base of what is now Osaka.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18494,7 +18534,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 13,
-      "texto": "10 de marzo de 2026 · 30 personas · Next.js, Gemini, Cloud Run",
+      "texto": "10 de marzo de 2026 · Google México · Next.js, Gemini, Cloud Run",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18507,7 +18547,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 11,
-      "texto": "March 10, 2026 · 30 people · Next.js, Gemini, Cloud Run",
+      "texto": "March 10, 2026 · Google Mexico · Next.js, Gemini, Cloud Run",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18519,8 +18559,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 48,
-      "texto": "La programé de punta a punta para explicar GEO en Google Señales, con KUBO, una marca demo, como ejemplo. El RAG es propio: embeddings y búsqueda por similitud, y sus respuestas entregaban citas. Cada persona participaba desde su celular y comparaba las respuestas sin contexto y con contexto.",
+      "palabras": 52,
+      "texto": "La construí para explicar GEO en el evento de Google Señales usando KUBO, una marca ficticia de calzado. Monté un RAG propio con búsqueda por similitud y citas. En la dinámica, la audiencia entraba desde el celular para ver cómo respondía el modelo antes y después de activar la optimización de marca.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -18532,8 +18572,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 49,
-      "texto": "I wrote it end to end to explain GEO at Google Señales, using KUBO, a demo brand, as the example. The RAG is my own: embeddings and similarity search, and its answers came with citations. Each person joined from their phone and compared the answers with and without context.",
+      "palabras": 48,
+      "texto": "I built it to explain GEO at Google Señales, using KUBO, a fictional shoe brand. I set up my own RAG with similarity search and citations. During the session, the audience joined from their phones to see how the model answered before and after turning on brand optimization.",
       "fuente": "src/data/perfil.ts"
     },
     {
@@ -19213,6 +19253,19 @@
       "fuente": "src/data/escritos.ts"
     },
     {
+      "id": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.v:es",
+      "par": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.v:en",
+      "pagina": "Artículo diagnostico-484",
+      "url": "/articulos/como-revisamos-484-conversaciones/",
+      "seccion": "(inicio) · figs",
+      "tipo": "articulo",
+      "idioma": "es",
+      "alcance": "microcopy",
+      "palabras": 2,
+      "texto": "70 ms",
+      "fuente": "src/data/escritos.ts"
+    },
+    {
       "id": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.l:es",
       "par": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.l:en",
       "pagina": "Artículo diagnostico-484",
@@ -19220,9 +19273,9 @@
       "seccion": "(inicio) · figs",
       "tipo": "articulo",
       "idioma": "es",
-      "alcance": "microcopy",
-      "palabras": 4,
-      "texto": "usuarios activos de Osaka",
+      "alcance": "reescribir",
+      "palabras": 8,
+      "texto": "de mediana en las respuestas correctas del MCP",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19247,8 +19300,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 42,
-      "texto": "Tomamos como muestra las conversaciones reales de la app web desde que se publicó: 484. La revisión la hicimos personas del equipo. El criterio era uno solo: lo que respondía Osaka tenía que coincidir con los datos que el cliente ya tenía.",
+      "palabras": 46,
+      "texto": "Tomamos las 484 conversaciones reales registradas en la app web de Osaka desde que se publicó. La revisión la hicimos varias personas del equipo con una sola regla: la respuesta de Osaka tenía que coincidir con los datos que el cliente ya tenía en sus cuentas.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19260,8 +19313,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "Mi papel: lideré el diagnóstico como product owner de Osaka. El código de la versión en producción lo escribió, en su mayor parte, un desarrollador de mi equipo.",
+      "palabras": 31,
+      "texto": "Yo me encargué de liderar el diagnóstico de calidad como co-dueño técnico del proyecto. La mayor parte del código de la versión en producción la escribió un desarrollador de mi equipo.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19299,8 +19352,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 42,
-      "texto": "La falla principal: en lugar de usar las herramientas del servidor, muchas veces el modelo hacía la aritmética por su cuenta. Un modelo de lenguaje no calcula; escribe texto que parece un cálculo. El resultado se ve convincente y puede estar mal.",
+      "palabras": 46,
+      "texto": "El problema más común era que el modelo se saltaba las herramientas del servidor e intentaba hacer las operaciones por su cuenta. En lugar de pedirle el cálculo al backend, predecía los números en la redacción, así que entregaba datos inventados con un tono bastante seguro.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19312,8 +19365,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "Lo arreglamos forzando el uso de herramientas: las operaciones con números se hacen en código, y el modelo decide cuál pedir y redacta la respuesta.",
+      "palabras": 29,
+      "texto": "Obligamos al flujo a pasar cualquier cuenta por código determinista. Dejamos que el modelo solo interprete la duda del usuario, elija qué herramienta consultar y redacte el resultado final.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19338,8 +19391,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 43,
-      "texto": "La segunda falla no estaba en el cálculo. A veces la salida del modelo se interpretaba mal al procesarla y la interfaz no la mostraba correctamente. Para quien pregunta, el efecto es el mismo que un dato equivocado: no puede usar la respuesta.",
+      "palabras": 45,
+      "texto": "El segundo grupo de fallas ocurría al procesar la respuesta en la interfaz. Cuando el formateo se rompía, el usuario veía texto técnico del sistema o campos vacíos en lugar de su métrica, lo que volvía inútil la respuesta para quien estaba revisando su cuenta.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19486,6 +19539,19 @@
       "fuente": "src/data/escritos.ts"
     },
     {
+      "id": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.v:en",
+      "par": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.v:es",
+      "pagina": "Artículo diagnostico-484",
+      "url": "/en/articles/how-we-reviewed-484-conversations/",
+      "seccion": "(inicio) · figs",
+      "tipo": "articulo",
+      "idioma": "en",
+      "alcance": "microcopy",
+      "palabras": 2,
+      "texto": "70 ms",
+      "fuente": "src/data/escritos.ts"
+    },
+    {
       "id": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.l:en",
       "par": "data/escritos.ts:articles.diagnostico-484.body.1.items.1.l:es",
       "pagina": "Artículo diagnostico-484",
@@ -19494,8 +19560,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "microcopy",
-      "palabras": 3,
-      "texto": "active Osaka users",
+      "palabras": 5,
+      "texto": "median for correct MCP responses",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19521,7 +19587,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 41,
-      "texto": "As our sample we took the real conversations from the web app since it was released: 484. People on the team did the review. There was a single criterion: what Osaka answered had to match the data the client already had.",
+      "texto": "We took the 484 real conversations logged in Osaka’s web app since it was released. Several people on the team did the review with a single rule: Osaka’s answer had to match the data the client already had in their accounts.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19534,7 +19600,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 23,
-      "texto": "My role: I led the review as Osaka’s product owner. Most of the production code was written by a developer on my team.",
+      "texto": "I led the quality diagnosis as the project’s co-technical owner. Most of the production code was written by a developer on my team.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19572,8 +19638,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 39,
-      "texto": "The main failure: instead of using the server’s tools, the model often did the arithmetic on its own. A language model doesn’t calculate; it writes text that looks like a calculation. The result looks convincing and can be wrong.",
+      "palabras": 46,
+      "texto": "The most common problem was that the model skipped the server’s tools and tried to do the math on its own. Instead of asking the backend for the calculation, it predicted the numbers as it wrote, so it delivered made-up data in a fairly confident tone.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19585,8 +19651,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 25,
-      "texto": "We fixed it by forcing tool use: operations on numbers run in code, and the model decides which one to request and writes the answer.",
+      "palabras": 24,
+      "texto": "We forced every calculation through deterministic code. The model only interprets the user’s question, picks which tool to call and writes the final answer.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -19612,7 +19678,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 39,
-      "texto": "The second failure wasn’t in the calculation. Sometimes the model’s output was parsed wrong and the interface didn’t display it correctly. For the person asking, the effect is the same as a wrong number: they can’t use the answer.",
+      "texto": "The second group of failures happened when the interface processed the answer. When formatting broke, the user saw technical system text or empty fields instead of their metric, which made the answer useless to whoever was checking their account.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20040,8 +20106,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 54,
-      "texto": "Creé el marketplace de plugins de Claude Code de la agencia para que todos los dashboards salgan de la misma base: un stack cerrado, convenciones de BigQuery, design system y despliegue a Cloud Run. Encima van los hooks, que detienen al agente antes de que haga algo que no debe. Algunas de las reglas:",
+      "palabras": 56,
+      "texto": "Armé el marketplace de plugins de Claude Code para los equipos de la agencia. La meta era que cualquier dashboard partiera de la misma base: stack cerrado, convenciones en BigQuery, design system y despliegue a Cloud Run. Encima van los hooks, que frenan al agente antes de que haga algo que no debe. Entre las reglas:",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20054,7 +20120,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 6,
-      "texto": "Ningún agente escribe directamente en Firestore.",
+      "texto": "Ningún agente escribe directo en Firestore.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20066,8 +20132,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 12,
-      "texto": "Ningún token ni credencial en un repositorio ni en un lugar público.",
+      "palabras": 10,
+      "texto": "Cero credenciales o tokens en repositorios ni en lugares públicos.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20080,7 +20146,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 8,
-      "texto": "Ninguna contraseña sin cifrar o en texto plano.",
+      "texto": "Ninguna contraseña en texto plano ni sin cifrar.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20092,8 +20158,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 9,
-      "texto": "Google Sheets no se usa como fuente de datos.",
+      "palabras": 10,
+      "texto": "Google Sheets no se admite como base de datos productiva.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20105,8 +20171,8 @@
       "tipo": "articulo",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 11,
-      "texto": "La estructura y la arquitectura acordadas, en frontend y en backend.",
+      "palabras": 10,
+      "texto": "Respetar la arquitectura y estructura acordadas en frontend y backend.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20300,8 +20366,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 50,
-      "texto": "I created the agency’s Claude Code plugin marketplace so every dashboard starts from the same base: a fixed stack, BigQuery conventions, a design system and deployment to Cloud Run. On top of that are the hooks, which stop the agent before it does something it shouldn’t. Some of the rules:",
+      "palabras": 56,
+      "texto": "I built the Claude Code plugin marketplace for the agency’s teams. The goal was for every dashboard to start from the same base: a fixed stack, BigQuery conventions, a design system and deployment to Cloud Run. On top of that are the hooks, which stop the agent before it does something it shouldn’t. Among the rules:",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20326,8 +20392,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 11,
-      "texto": "No token or credential in a repository or any public place.",
+      "palabras": 9,
+      "texto": "Zero credentials or tokens in repositories or public places.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20338,9 +20404,9 @@
       "seccion": "What the plugins fix in place · ul",
       "tipo": "articulo",
       "idioma": "en",
-      "alcance": "microcopy",
-      "palabras": 5,
-      "texto": "No unencrypted or plain-text passwords.",
+      "alcance": "reescribir",
+      "palabras": 7,
+      "texto": "No passwords in plain text or unencrypted.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20352,8 +20418,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 9,
-      "texto": "Google Sheets is not used as a data source.",
+      "palabras": 8,
+      "texto": "Google Sheets isn’t allowed as a production database.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -20365,8 +20431,8 @@
       "tipo": "articulo",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 9,
-      "texto": "The agreed structure and architecture, on frontend and backend.",
+      "palabras": 10,
+      "texto": "Follow the agreed architecture and structure on frontend and backend.",
       "fuente": "src/data/escritos.ts"
     },
     {
@@ -23282,8 +23348,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 79,
-      "texto": "AI & Automation Lead en EPA.Digital, una agencia mexicana de performance marketing de unas 200 personas. Más de 10 años en marketing y 7 en datos: entré en cuentas, pasé por analítica y CRO, fui gerente de datos y desde 2024 construyo los sistemas de IA que usan los equipos de cuentas (servidores MCP, RAG, agentes y dashboards en Google Cloud). Dirijo a un desarrollador de IA y he liderado equipos de desarrollo, CRO y medición en proyectos específicos.",
+      "palabras": 69,
+      "texto": "AI & Automation Lead en EPA.Digital, una agencia mexicana de performance marketing de unas 200 personas. Entré en cuentas en 2017, lideré el programa de CRO y fui gerente de datos. Desde 2024 construyo los sistemas de IA que usan los equipos de cuentas (servidores MCP, RAG, agentes y dashboards en Google Cloud), con reglas y SQL primero y el modelo donde aporta. Dirijo a un desarrollador de IA.",
       "fuente": "cv/cv-es.md",
       "linea": 8
     },
@@ -23338,8 +23404,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 93,
-      "texto": "**Osaka, servidor MCP de medios.** Construí solo la primera versión en 2025 (FastMCP sobre BigQuery) y hoy soy product owner de la versión en producción (TypeScript, Hono, Cloud Run, OAuth para Claude.ai): diseñé buena parte de la app, decidí qué features entraban y aporté el proveedor de DV360 y la autenticación del MCP. Un desarrollador de mi equipo escribió cerca del 80 % del código. 47 usuarios activos consultan con él Meta, Google Ads, GA4, TikTok, Bing y DV360 (panel de administración, oct 2026). Lideré un diagnóstico de calidad sobre 484 conversaciones reales.",
+      "palabras": 104,
+      "texto": "**Osaka, servidor MCP de medios.** Construí la primera versión en 2025 con FastMCP sobre BigQuery y hoy soy co-dueño técnico de la versión en producción (TypeScript, Hono, Cloud Run y OAuth para Claude.ai). Diseñé la interfaz, definí las funciones y programé el conector de DV360 junto con la autenticación del MCP, mientras un desarrollador de mi equipo escribió la mayor parte del backend. Permite a los equipos de cuentas consultar en lenguaje natural datos de Meta, Google Ads, GA4, TikTok, Bing y DV360 para resolver dudas de campaña sin armar un reporte manual. Para evaluar su precisión, lideré un diagnóstico sobre 484 conversaciones reales.",
       "fuente": "cv/cv-es.md",
       "linea": 16
     },
@@ -23352,8 +23418,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 50,
-      "texto": "**Librería de Prompts.** Diseñé y construí el repositorio de prompts y automatizaciones de la agencia (Next.js, Firestore, Cloud Run), abierto a las 170 personas que tenía EPA en su lanzamiento. 38 usuarios activos en 30 días, 44 recursos y 0 USD al mes de operación (panel de administración, nov 2026).",
+      "palabras": 44,
+      "texto": "**Librería de Prompts.** Diseñé y construí el repositorio central de prompts y automatizaciones de la agencia (Next.js, Firestore, Cloud Run). Desde su apertura en noviembre de 2025 la han usado 190 personas; tiene 44 recursos publicados y cuesta menos de 4 USD al mes.",
       "fuente": "cv/cv-es.md",
       "linea": 17
     },
@@ -23366,8 +23432,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 49,
-      "texto": "**Hopper.** Diseñé y construí el portal de QA de los dashboards. Cada bug me costaba una llamada; ahora Gemini hace el triage y la clasificación, el código lee el dato real y se abre un issue priorizado en GitHub. 149 reportes de 9 personas (panel de Hopper, nov 2026).",
+      "palabras": 59,
+      "texto": "**Hopper.** Diseñé y construí el portal de QA para dashboards (Next.js, Cloud Run con IAP). Antes, cada bug exigía una llamada y una matriz de Excel que llegaba casi vacía. Con Hopper, Gemini clasifica la falla (14 de 16 coincidencias en una prueba a ciegas), el código valida contra el dato real y se abre el issue en GitHub.",
       "fuente": "cv/cv-es.md",
       "linea": 18
     },
@@ -23380,8 +23446,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 33,
-      "texto": "**Einstein.** Definí arquitectura, permisos y roadmap de la base de conocimiento con RAG y conector MCP (FastAPI, React, Qdrant, Claude vía Vertex AI), como product owner; lo construyó un desarrollador de mi equipo.",
+      "palabras": 36,
+      "texto": "**Einstein.** Product owner de la base de conocimiento interna con RAG y conector MCP (FastAPI, React, Qdrant, Vertex AI). Simplifiqué permisos eliminando flujos de aprobación para destrabar el uso; la construyó un desarrollador a mi cargo.",
       "fuente": "cv/cv-es.md",
       "linea": 19
     },
@@ -23394,8 +23460,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 32,
-      "texto": "**Demo en vivo de GEO.** La programé de punta a punta para Google Señales (marzo de 2026, 30 personas): RAG propio con embeddings, búsqueda por similitud y citas (Next.js, Gemini, Cloud Run).",
+      "palabras": 38,
+      "texto": "**Demo interactiva de GEO.** Desarrollé la aplicación para Google Señales (marzo de 2026): un sistema RAG que contrastaba respuestas de LLM con y sin optimización para una marca ficticia, usando embeddings y citas verificables (Next.js, Gemini, Cloud Run).",
       "fuente": "cv/cv-es.md",
       "linea": 20
     },
@@ -23408,8 +23474,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "**Dashboards para clientes.** Co-desarrollé ETL y dashboards de SKU en Cloud Run para varios clientes; en uno, el análisis diario bajó de un día a unos 30 minutos (estimación propia).",
+      "palabras": 35,
+      "texto": "**Dashboards para clientes.** Co-desarrollé el ETL y tableros de SKU con BigQuery y Cloud Run para clientes de la agencia; en 2026, el análisis diario bajó de un día a unos 30 minutos (estimación propia).",
       "fuente": "cv/cv-es.md",
       "linea": 21
     },
@@ -23422,8 +23488,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 27,
-      "texto": "**Plugins de Claude Code.** Creé el marketplace de plugins de la agencia: stack cerrado para dashboards, convenciones de BigQuery, despliegue a Cloud Run y hooks de protección.",
+      "palabras": 32,
+      "texto": "**Plugins de Claude Code.** Construí el marketplace interno para estandarizar el desarrollo de dashboards: stack cerrado, convenciones de BigQuery, despliegues automáticos a Cloud Run y guardrails para impedir operaciones destructivas en producción.",
       "fuente": "cv/cv-es.md",
       "linea": 22
     },
@@ -23437,7 +23503,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 29,
-      "texto": "**Formación y presentaciones.** Cursos internos de prompting, AI Fluency y dashboards con Claude Code; curso de GEO en la Universidad Panamericana; presentaciones en Google Señales y Growth Stack Sessions.",
+      "texto": "**Formación y presentaciones.** Cursos internos de prompting, AI Fluency y dashboards con Claude Code; curso de GEO en una universidad privada; presentaciones en Google Señales y Growth Stack Sessions.",
       "fuente": "cv/cv-es.md",
       "linea": 23
     },
@@ -23465,7 +23531,7 @@
       "idioma": "es",
       "alcance": "reescribir",
       "palabras": 37,
-      "texto": "Diseñé la base de datos central de medios en BigQuery y colaboré en la creación de un reemplazo interno de Supermetrics (Apps Script y Cloud Functions), origen de la plataforma de datos que la agencia usa hoy.",
+      "texto": "Diseñé en BigQuery la base de datos central de medios de la agencia y un add-on de Google Sheets para consultarla. Colaboré en el reemplazo interno de Supermetrics con Apps Script y Cloud Functions, base de Pitágoras.",
       "fuente": "cv/cv-es.md",
       "linea": 27
     },
@@ -23478,8 +23544,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 17,
-      "texto": "Estandaricé análisis para clientes en R y Quarto, y automaticé Google Ads con aprobación humana en Sheets.",
+      "palabras": 24,
+      "texto": "Estandaricé auditorías de UX y segmentación de campañas con plantillas en R y Quarto, y automaticé términos de Google Ads con aprobación en Sheets.",
       "fuente": "cv/cv-es.md",
       "linea": 28
     },
@@ -23506,8 +23572,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 31,
-      "texto": "Creé el programa de CRO de la agencia con un equipo de tres (UX, desarrollo y análisis) y trabajé con la Dirección de Marketing en KPIs y reportes automatizados con R.",
+      "palabras": 41,
+      "texto": "Formé el programa de CRO con un equipo de UX, desarrollo y análisis. Diseñé la medición de embudos y automaticé reportes en R y Google Sheets para la Dirección de Marketing, trabajo que derivó en mi nombramiento como Gerente de Datos.",
       "fuente": "cv/cv-es.md",
       "linea": 32
     },
@@ -23562,8 +23628,8 @@
       "tipo": "perfil",
       "idioma": "es",
       "alcance": "reescribir",
-      "palabras": 56,
-      "texto": "Por diversión hago apps con agentes. Algunas, como **Iterum** (viajes), **Domi** (renta de departamentos en CDMX) y **Vocatio** (búsqueda de empleo), están desplegadas en Cloud Run sobre **Fundamentum**, mi chasis en Python con ADK, Gemini y Claude vía Vertex AI, medición de costo en BigQuery, guardrails y evals. Casos en josecarloscorona.dev; código del chasis en github.com/Metuendus/fundamentum.",
+      "palabras": 60,
+      "texto": "Por diversión hago apps con agentes en las que soy el primer usuario: **Iterum** (viajes), **Domi** (renta de departamentos en CDMX) y **Vocatio** (búsqueda de empleo), desplegadas en Cloud Run sobre **Fundamentum**, mi chasis en Python con ADK, Gemini y Claude vía Vertex AI, medición de costo en BigQuery, guardrails y evals. Casos en josecarloscorona.dev; código del chasis en github.com/Metuendus/fundamentum.",
       "fuente": "cv/cv-es.md",
       "linea": 40
     },
@@ -23772,8 +23838,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 73,
-      "texto": "AI & Automation Lead at EPA.Digital, a Mexican performance-marketing agency of about 200 people. 10+ years in marketing and 7 in data: I started in account management, moved through analytics and CRO, became a data manager, and since 2024 I’ve built the AI systems the account teams use (MCP servers, RAG, agents and dashboards on Google Cloud). I lead one AI developer and have led development, CRO and measurement teams on specific projects.",
+      "palabras": 64,
+      "texto": "AI & Automation Lead at EPA.Digital, a Mexican performance-marketing agency of about 200 people. I joined account management in 2017, led the CRO program and was data manager. Since 2024 I’ve built the AI systems account teams use (MCP servers, RAG, agents and dashboards on Google Cloud), with rules and SQL first and the model where it adds value. I lead one AI developer.",
       "fuente": "cv/cv-en.md",
       "linea": 8
     },
@@ -23828,8 +23894,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 86,
-      "texto": "**Osaka, media MCP server.** Built the first version alone in 2025 (FastMCP on BigQuery) and now serve as product owner of the production version (TypeScript, Hono, Cloud Run, OAuth for Claude.ai): designed much of the app, decided which features went in and contributed the DV360 provider and MCP authentication. A developer on my team wrote about 80% of the code. 47 active users query Meta, Google Ads, GA4, TikTok, Bing and DV360 with it (admin dashboard, Oct 2026). Led a quality diagnosis on 484 real conversations.",
+      "palabras": 91,
+      "texto": "**Osaka, media MCP server.** Built the first version in 2025 with FastMCP on BigQuery; now co-technical owner of the production version (TypeScript, Hono, Cloud Run and OAuth for Claude.ai). Designed the interface, defined the features and wrote the DV360 connector and MCP authentication, while a developer on my team wrote most of the backend. Account teams use it to query Meta, Google Ads, GA4, TikTok, Bing and DV360 data in plain language and answer campaign questions without a manual report. To measure its accuracy, led a diagnosis over 484 real conversations.",
       "fuente": "cv/cv-en.md",
       "linea": 16
     },
@@ -23842,8 +23908,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 43,
-      "texto": "**Prompt Library.** Designed and built the agency’s prompt and automation repository (Next.js, Firestore, Cloud Run), opened to the 170 people EPA had at launch. 38 active users in 30 days, 44 resources and 0 USD a month to run (admin dashboard, Nov 2026).",
+      "palabras": 39,
+      "texto": "**Prompt Library.** Designed and built the agency’s central prompt and automation repository (Next.js, Firestore, Cloud Run). Since it opened in November 2025, 190 people have used it; it holds 44 published resources and costs under 4 USD a month.",
       "fuente": "cv/cv-en.md",
       "linea": 17
     },
@@ -23856,8 +23922,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 44,
-      "texto": "**Hopper.** Designed and built the QA portal for dashboards. Every bug used to cost me a call; now Gemini does the triage and classification, code reads the real figure and a prioritized GitHub issue opens. 149 reports from 9 people (Hopper dashboard, Nov 2026).",
+      "palabras": 53,
+      "texto": "**Hopper.** Designed and built the QA portal for dashboards (Next.js, Cloud Run with IAP). Before, every bug took a call and an Excel matrix that arrived almost empty. With Hopper, Gemini classifies the failure (14 of 16 matches in a blind test), code checks against the real figure and a GitHub issue opens.",
       "fuente": "cv/cv-en.md",
       "linea": 18
     },
@@ -23870,8 +23936,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 33,
-      "texto": "**Einstein.** Set the architecture, permissions and roadmap of the RAG knowledge base with an MCP connector (FastAPI, React, Qdrant, Claude on Vertex AI), as product owner; a developer on my team built it.",
+      "palabras": 34,
+      "texto": "**Einstein.** Product owner of the internal RAG knowledge base with an MCP connector (FastAPI, React, Qdrant, Vertex AI). Simplified permissions by removing approval flows to unblock usage; a developer reporting to me built it.",
       "fuente": "cv/cv-en.md",
       "linea": 19
     },
@@ -23884,8 +23950,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "**Live GEO demo.** Wrote it end to end for Google Señales (March 2026, 30 people): my own RAG with embeddings, similarity search and citations (Next.js, Gemini, Cloud Run).",
+      "palabras": 35,
+      "texto": "**Interactive GEO demo.** Built the app for Google Señales (March 2026): a RAG system that compared LLM answers with and without optimization for a fictional brand, using embeddings and verifiable citations (Next.js, Gemini, Cloud Run).",
       "fuente": "cv/cv-en.md",
       "linea": 20
     },
@@ -23899,7 +23965,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 31,
-      "texto": "**Client dashboards.** Co-developed SKU dashboards and ETL on Cloud Run for several clients; for one of them, daily analysis went from a full day to about 30 minutes (my own estimate).",
+      "texto": "**Client dashboards.** Co-developed SKU ETL and dashboards with BigQuery and Cloud Run for agency clients; in 2026, daily analysis dropped from a full day to about 30 minutes (my own estimate).",
       "fuente": "cv/cv-en.md",
       "linea": 21
     },
@@ -23912,8 +23978,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 21,
-      "texto": "**Claude Code plugins.** Built the agency’s plugin marketplace: a fixed stack for dashboards, BigQuery conventions, Cloud Run deployment and protective hooks.",
+      "palabras": 29,
+      "texto": "**Claude Code plugins.** Built the internal marketplace to standardize dashboard development: a fixed stack, BigQuery conventions, automated deployment to Cloud Run and guardrails that block destructive operations in production.",
       "fuente": "cv/cv-en.md",
       "linea": 22
     },
@@ -23926,8 +23992,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 28,
-      "texto": "**Training and talks.** Internal courses on prompting, AI Fluency and dashboards with Claude Code; a GEO course at Universidad Panamericana; talks at Google Señales and Growth Stack Sessions.",
+      "palabras": 29,
+      "texto": "**Training and talks.** Internal courses on prompting, AI Fluency and dashboards with Claude Code; a GEO course at a private university; talks at Google Señales and Growth Stack Sessions.",
       "fuente": "cv/cv-en.md",
       "linea": 23
     },
@@ -23954,8 +24020,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 30,
-      "texto": "Designed the agency’s central media database on BigQuery and helped build an in-house Supermetrics replacement (Apps Script and Cloud Functions), the origin of the data platform the agency uses today.",
+      "palabras": 32,
+      "texto": "Designed the agency’s central media database on BigQuery and a Google Sheets add-on to query it. Helped build the in-house Supermetrics replacement with Apps Script and Cloud Functions, the base of Pitágoras.",
       "fuente": "cv/cv-en.md",
       "linea": 27
     },
@@ -23969,7 +24035,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 21,
-      "texto": "Standardized client analysis in R and Quarto, and automated Google Ads with human approval in Sheets for keywords and search terms.",
+      "texto": "Standardized UX audits and campaign segmentation with R and Quarto templates, and automated Google Ads search terms with approval in Sheets.",
       "fuente": "cv/cv-en.md",
       "linea": 28
     },
@@ -23996,8 +24062,8 @@
       "tipo": "perfil",
       "idioma": "en",
       "alcance": "reescribir",
-      "palabras": 27,
-      "texto": "Created the agency’s CRO program with a team of three (UX, development and analysis) and worked with the Marketing Director on KPIs and automated reporting in R.",
+      "palabras": 37,
+      "texto": "Set up the CRO program with a team covering UX, development and analysis. Designed funnel measurement and automated reports in R and Google Sheets for the Marketing Director, work that led to my appointment as Data Manager.",
       "fuente": "cv/cv-en.md",
       "linea": 32
     },
@@ -24053,7 +24119,7 @@
       "idioma": "en",
       "alcance": "reescribir",
       "palabras": 56,
-      "texto": "I build agent apps for fun. Some, such as **Iterum** (travel), **Domi** (apartment hunting in Mexico City) and **Vocatio** (job search), are deployed on Cloud Run on top of **Fundamentum**, my Python chassis with ADK, Gemini and Claude on Vertex AI, cost tracking in BigQuery, guardrails and evals. Case studies at josecarloscorona.dev; chassis code at github.com/Metuendus/fundamentum.",
+      "texto": "I build agent apps for fun, where I’m the first user: **Iterum** (travel), **Domi** (apartment hunting in Mexico City) and **Vocatio** (job search), deployed on Cloud Run on top of **Fundamentum**, my Python chassis with ADK, Gemini and Claude on Vertex AI, cost tracking in BigQuery, guardrails and evals. Cases at josecarloscorona.dev; chassis code at github.com/Metuendus/fundamentum.",
       "fuente": "cv/cv-en.md",
       "linea": 40
     },

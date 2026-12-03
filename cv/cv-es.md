@@ -5,7 +5,7 @@ josecarloscorona.dev · linkedin.com/in/josecarloscorona · github.com/Metuendus
 
 ## Perfil
 
-AI & Automation Lead en EPA.Digital, una agencia mexicana de performance marketing de unas 200 personas. Más de 10 años en marketing y 7 en datos: entré en cuentas, pasé por analítica y CRO, fui gerente de datos y desde 2024 construyo los sistemas de IA que usan los equipos de cuentas (servidores MCP, RAG, agentes y dashboards en Google Cloud). Dirijo a un desarrollador de IA y he liderado equipos de desarrollo, CRO y medición en proyectos específicos.
+AI & Automation Lead en EPA.Digital, una agencia mexicana de performance marketing de unas 200 personas. Entré en cuentas en 2017, lideré el programa de CRO y fui gerente de datos. Desde 2024 construyo los sistemas de IA que usan los equipos de cuentas (servidores MCP, RAG, agentes y dashboards en Google Cloud), con reglas y SQL primero y el modelo donde aporta. Dirijo a un desarrollador de IA.
 
 ## Experiencia
 
@@ -13,23 +13,23 @@ AI & Automation Lead en EPA.Digital, una agencia mexicana de performance marketi
 
 #### AI & Automation Lead | sep 2024 – hoy
 
-- **Osaka, servidor MCP de medios.** Construí solo la primera versión en 2025 (FastMCP sobre BigQuery) y hoy soy product owner de la versión en producción (TypeScript, Hono, Cloud Run, OAuth para Claude.ai): diseñé buena parte de la app, decidí qué features entraban y aporté el proveedor de DV360 y la autenticación del MCP. Un desarrollador de mi equipo escribió cerca del 80 % del código. 47 usuarios activos consultan con él Meta, Google Ads, GA4, TikTok, Bing y DV360 (panel de administración, oct 2026). Lideré un diagnóstico de calidad sobre 484 conversaciones reales.
-- **Librería de Prompts.** Diseñé y construí el repositorio de prompts y automatizaciones de la agencia (Next.js, Firestore, Cloud Run), abierto a las 170 personas que tenía EPA en su lanzamiento. 38 usuarios activos en 30 días, 44 recursos y 0 USD al mes de operación (panel de administración, nov 2026).
-- **Hopper.** Diseñé y construí el portal de QA de los dashboards. Cada bug me costaba una llamada; ahora Gemini hace el triage y la clasificación, el código lee el dato real y se abre un issue priorizado en GitHub. 149 reportes de 9 personas (panel de Hopper, nov 2026).
-- **Einstein.** Definí arquitectura, permisos y roadmap de la base de conocimiento con RAG y conector MCP (FastAPI, React, Qdrant, Claude vía Vertex AI), como product owner; lo construyó un desarrollador de mi equipo.
-- **Demo en vivo de GEO.** La programé de punta a punta para Google Señales (marzo de 2026, 30 personas): RAG propio con embeddings, búsqueda por similitud y citas (Next.js, Gemini, Cloud Run).
-- **Dashboards para clientes.** Co-desarrollé ETL y dashboards de SKU en Cloud Run para varios clientes; en uno, el análisis diario bajó de un día a unos 30 minutos (estimación propia).
-- **Plugins de Claude Code.** Creé el marketplace de plugins de la agencia: stack cerrado para dashboards, convenciones de BigQuery, despliegue a Cloud Run y hooks de protección.
-- **Formación y presentaciones.** Cursos internos de prompting, AI Fluency y dashboards con Claude Code; curso de GEO en la Universidad Panamericana; presentaciones en Google Señales y Growth Stack Sessions.
+- **Osaka, servidor MCP de medios.** Construí la primera versión en 2025 con FastMCP sobre BigQuery y hoy soy co-dueño técnico de la versión en producción (TypeScript, Hono, Cloud Run y OAuth para Claude.ai). Diseñé la interfaz, definí las funciones y programé el conector de DV360 junto con la autenticación del MCP, mientras un desarrollador de mi equipo escribió la mayor parte del backend. Permite a los equipos de cuentas consultar en lenguaje natural datos de Meta, Google Ads, GA4, TikTok, Bing y DV360 para resolver dudas de campaña sin armar un reporte manual. Para evaluar su precisión, lideré un diagnóstico sobre 484 conversaciones reales.
+- **Librería de Prompts.** Diseñé y construí el repositorio central de prompts y automatizaciones de la agencia (Next.js, Firestore, Cloud Run). Desde su apertura en noviembre de 2025 la han usado 190 personas; tiene 44 recursos publicados y cuesta menos de 4 USD al mes.
+- **Hopper.** Diseñé y construí el portal de QA para dashboards (Next.js, Cloud Run con IAP). Antes, cada bug exigía una llamada y una matriz de Excel que llegaba casi vacía. Con Hopper, Gemini clasifica la falla (14 de 16 coincidencias en una prueba a ciegas), el código valida contra el dato real y se abre el issue en GitHub.
+- **Einstein.** Product owner de la base de conocimiento interna con RAG y conector MCP (FastAPI, React, Qdrant, Vertex AI). Simplifiqué permisos eliminando flujos de aprobación para destrabar el uso; la construyó un desarrollador a mi cargo.
+- **Demo interactiva de GEO.** Desarrollé la aplicación para Google Señales (marzo de 2026): un sistema RAG que contrastaba respuestas de LLM con y sin optimización para una marca ficticia, usando embeddings y citas verificables (Next.js, Gemini, Cloud Run).
+- **Dashboards para clientes.** Co-desarrollé el ETL y tableros de SKU con BigQuery y Cloud Run para clientes de la agencia; en 2026, el análisis diario bajó de un día a unos 30 minutos (estimación propia).
+- **Plugins de Claude Code.** Construí el marketplace interno para estandarizar el desarrollo de dashboards: stack cerrado, convenciones de BigQuery, despliegues automáticos a Cloud Run y guardrails para impedir operaciones destructivas en producción.
+- **Formación y presentaciones.** Cursos internos de prompting, AI Fluency y dashboards con Claude Code; curso de GEO en una universidad privada; presentaciones en Google Señales y Growth Stack Sessions.
 
 #### Gerente de Datos | sep 2020 – sep 2024
 
-- Diseñé la base de datos central de medios en BigQuery y colaboré en la creación de un reemplazo interno de Supermetrics (Apps Script y Cloud Functions), origen de la plataforma de datos que la agencia usa hoy.
-- Estandaricé análisis para clientes en R y Quarto, y automaticé Google Ads con aprobación humana en Sheets.
+- Diseñé en BigQuery la base de datos central de medios de la agencia y un add-on de Google Sheets para consultarla. Colaboré en el reemplazo interno de Supermetrics con Apps Script y Cloud Functions, base de Pitágoras.
+- Estandaricé auditorías de UX y segmentación de campañas con plantillas en R y Quarto, y automaticé términos de Google Ads con aprobación en Sheets.
 
 #### CRO & Data Analytics Lead | ene 2019 – sep 2020
 
-- Creé el programa de CRO de la agencia con un equipo de tres (UX, desarrollo y análisis) y trabajé con la Dirección de Marketing en KPIs y reportes automatizados con R.
+- Formé el programa de CRO con un equipo de UX, desarrollo y análisis. Diseñé la medición de embudos y automaticé reportes en R y Google Sheets para la Dirección de Marketing, trabajo que derivó en mi nombramiento como Gerente de Datos.
 
 #### Analista de marketing digital · Ejecutivo de cuentas | jul 2017 – dic 2018
 
@@ -37,7 +37,7 @@ AI & Automation Lead en EPA.Digital, una agencia mexicana de performance marketi
 
 ## Proyectos propios
 
-Por diversión hago apps con agentes. Algunas, como **Iterum** (viajes), **Domi** (renta de departamentos en CDMX) y **Vocatio** (búsqueda de empleo), están desplegadas en Cloud Run sobre **Fundamentum**, mi chasis en Python con ADK, Gemini y Claude vía Vertex AI, medición de costo en BigQuery, guardrails y evals. Casos en josecarloscorona.dev; código del chasis en github.com/Metuendus/fundamentum.
+Por diversión hago apps con agentes en las que soy el primer usuario: **Iterum** (viajes), **Domi** (renta de departamentos en CDMX) y **Vocatio** (búsqueda de empleo), desplegadas en Cloud Run sobre **Fundamentum**, mi chasis en Python con ADK, Gemini y Claude vía Vertex AI, medición de costo en BigQuery, guardrails y evals. Casos en josecarloscorona.dev; código del chasis en github.com/Metuendus/fundamentum.
 
 ## Habilidades
 

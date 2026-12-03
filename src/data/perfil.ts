@@ -45,19 +45,19 @@ export const secciones: Seccion[] = [
       {
         id: 'migracion',
         titulo: { es: 'Migración de Osaka a PassportHub', en: 'Migrating Osaka to PassportHub' },
-        dato: { es: 'Equipo de desarrollo de 5 personas, conmigo', en: 'Development team of 5, including me' },
+        dato: { es: '5 personas de desarrollo, incluyéndome', en: '5 people from development, including me' },
         texto: {
-          es: ['Osaka pasó a ser un módulo dentro de PassportHub. Lideré la migración con todo el equipo de desarrollo y la coordiné de punta a punta. La plataforma PassportHub la lideró el gerente de Desarrollo.'],
-          en: ['Osaka became a module inside PassportHub. I led the migration with the whole development team and coordinated it end to end. The PassportHub platform itself was led by the head of Development.'],
+          es: ['Integramos Osaka como módulo dentro de PassportHub, en Hono y TypeScript. Lideré la migración con el equipo de desarrollo; la plataforma PassportHub la lideró el gerente de Desarrollo.'],
+          en: ['We integrated Osaka as a module inside PassportHub, in Hono and TypeScript. I led the migration with the development team; the PassportHub platform was led by the head of Development.'],
         },
       },
       {
         id: 'consultoria',
         titulo: { es: 'Consultoría para un cliente regional', en: 'Consulting project for a regional client' },
-        dato: { es: 'Equipo de varias áreas: 2 de CRO, 1 de medición y la dirección general', en: 'Cross-functional team: 2 from CRO, 1 from measurement and the CEO’s office' },
+        dato: { es: 'Equipo de cuatro perfiles: dos en CRO, uno en medición y la dirección general', en: 'Team of four roles: two from CRO, one from measurement and the CEO’s office' },
         texto: {
-          es: ['Lideré un equipo de varias áreas en una consultoría que la agencia le vendió a un cliente regional.'],
-          en: ['I led a cross-functional team on a consulting project the agency sold to a regional client.'],
+          es: ['Coordiné este equipo en una consultoría que la agencia le vendió a un cliente regional.'],
+          en: ['I coordinated this team on a consulting project the agency sold to a regional client.'],
         },
       },
       {
@@ -65,8 +65,8 @@ export const secciones: Seccion[] = [
         titulo: { es: 'La investigación que terminó en Osaka', en: 'The research that became Osaka' },
         dato: { es: 'Equipo de varias áreas', en: 'Cross-functional team' },
         texto: {
-          es: ['Lideré la investigación original del servidor MCP que hoy es Osaka, con personas de distintas áreas de datos. Después programé solo la primera versión, en 2025.'],
-          en: ['I led the original research on the MCP server that is now Osaka, with people from different data teams. I then wrote the first version by myself, in 2025.'],
+          es: ['Lideré la investigación original, con personas de distintas áreas de datos, y programé solo la primera versión en 2025 con FastMCP y BigQuery: la base de lo que hoy es Osaka.'],
+          en: ['I led the original research, with people from different data teams, and wrote the first version alone in 2025 with FastMCP and BigQuery: the base of what is now Osaka.'],
         },
       },
     ],
@@ -79,10 +79,10 @@ export const secciones: Seccion[] = [
       {
         id: 'geo',
         titulo: { es: 'Demo en vivo de GEO', en: 'Live GEO demo' },
-        dato: { es: '10 de marzo de 2026 · 30 personas · Next.js, Gemini, Cloud Run', en: 'March 10, 2026 · 30 people · Next.js, Gemini, Cloud Run' },
+        dato: { es: '10 de marzo de 2026 · Google México · Next.js, Gemini, Cloud Run', en: 'March 10, 2026 · Google Mexico · Next.js, Gemini, Cloud Run' },
         texto: {
-          es: ['La programé de punta a punta para explicar GEO en Google Señales, con KUBO, una marca demo, como ejemplo. El RAG es propio: embeddings y búsqueda por similitud, y sus respuestas entregaban citas. Cada persona participaba desde su celular y comparaba las respuestas sin contexto y con contexto.'],
-          en: ['I wrote it end to end to explain GEO at Google Señales, using KUBO, a demo brand, as the example. The RAG is my own: embeddings and similarity search, and its answers came with citations. Each person joined from their phone and compared the answers with and without context.'],
+          es: ['La construí para explicar GEO en el evento de Google Señales usando KUBO, una marca ficticia de calzado. Monté un RAG propio con búsqueda por similitud y citas. En la dinámica, la audiencia entraba desde el celular para ver cómo respondía el modelo antes y después de activar la optimización de marca.'],
+          en: ['I built it to explain GEO at Google Señales, using KUBO, a fictional shoe brand. I set up my own RAG with similarity search and citations. During the session, the audience joined from their phones to see how the model answered before and after turning on brand optimization.'],
         },
       },
       {
