@@ -209,3 +209,9 @@ def test_redactor_revisa_nombres_cifras_y_largo():
     assert "coppel" in probs and "«47»" in probs and "cifra descartada" in probs
     falta = Variante(enfoque="x", textos=[TextoNuevo(id="otro", texto="Algo.")])
     assert "ids distintos" in revisar(b, falta, reglas, set())["problemas"][0]
+
+
+def test_titulo_lema():
+    regla = next(r for r in patrones.cargar_reglas(RAIZ / "ai_patterns.yaml") if r.id == "titulo-lema")
+    assert any(p.search("Toda cifra con fuente") for p in regla.patrones)
+    assert not any(p.search("Rastrear de dónde salió cada dato") for p in regla.patrones)

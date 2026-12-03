@@ -31,6 +31,13 @@ reglas:
     patrones:
       - '\bnot (only|just|merely)\b[^.;]{1,80}\bbut( also)?\b'
 
+  - id: titulo-lema
+    descripcion: "Título-lema absoluto («Toda cifra con fuente», «Cada paso tiene dueño»): forma de claim que la IA repite. Mejor un título que describa una acción."
+    severidad: media
+    idioma: es
+    patrones:
+      - '^\s*(todo|toda|todos|todas|cada|ningún|ninguna|nada)\s+\w+(\s+\w+)?\s+(con|sin|tiene|lleva|es)\s+\w+(\s+\w+)?\.?\s*$'
+
   - id: no-es-x-es-y
     descripcion: "«No es X, es Y» / «No se trata de X, se trata de Y»: antítesis de eslogan."
     severidad: grave
