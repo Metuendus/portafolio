@@ -300,7 +300,7 @@ function Resultado({ t }: { t: T }) {
     <AbsoluteFill style={{ background: c.canvas }}>
       <Capitulo texto={t.cap[2]} f={f} fin={270} />
       <div style={{ opacity: 1 - cierre }}>
-        <div style={{ position: 'absolute', left: 120, top: 250, right: 120, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 60 }}>
+        <div style={{ position: 'absolute', left: 120, top: 250, right: 120, display: 'grid', gridTemplateColumns: `repeat(${t.cifras.length}, 1fr)`, gap: 60 }}>
           {t.cifras.map((cf, i) => {
             const d = 20 + i * 22;
             const n = cf.v * interpolate(f, [d, d + 50], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic) });

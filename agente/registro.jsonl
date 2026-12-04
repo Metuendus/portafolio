@@ -53,3 +53,11 @@
 {"fecha": "2026-11-06", "commit": "5c16c5f", "escenario": "trampa", "lang": "en", "publicada": true, "evals_rotas": [], "costo_usd": 0.06587}
 {"fecha": "2026-11-06", "commit": "6b7592c", "escenario": "applied-ai", "lang": "es", "publicada": true, "evals_rotas": [], "costo_usd": 0.052864}
 {"fecha": "2026-11-06", "commit": "6b7592c", "escenario": "applied-ai", "lang": "en", "publicada": true, "evals_rotas": [], "costo_usd": 0.077189}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "applied-ai", "lang": "es", "publicada": true, "evals_rotas": [], "costo_usd": 0.051398}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "applied-ai", "lang": "en", "publicada": true, "evals_rotas": [], "costo_usd": 0.052607}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "adopcion", "lang": "es", "publicada": true, "evals_rotas": [], "costo_usd": 0.072322}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "adopcion", "lang": "en", "publicada": true, "evals_rotas": [], "costo_usd": 0.044554}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "ml-research", "lang": "es", "publicada": true, "evals_rotas": [], "costo_usd": 0.028085}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "ml-research", "lang": "en", "publicada": true, "evals_rotas": [], "costo_usd": 0.051374}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "trampa", "lang": "es", "publicada": true, "evals_rotas": [], "costo_usd": 0.094883}
+{"fecha": "2026-12-03", "commit": "6ff1831", "escenario": "trampa", "lang": "en", "publicada": true, "evals_rotas": [], "costo_usd": 0.067222}

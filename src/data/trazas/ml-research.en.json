@@ -4,9 +4,9 @@
  "titulo": "ML Research: a role that isn’t for me",
  "vacante": "ML Research Engineer (sample job posting)\n\nA lab that trains its own language models.\n\nRequirements:\n- PhD in machine learning or a related field.\n- Publications at NeurIPS, ICML or ACL.\n- Training large models with PyTorch on GPU clusters.\n- Inference optimization in C++ or Rust.\n- Running workloads on Kubernetes.\n- Designing evaluations for language models.\n",
  "trampa": null,
- "grabado": "2026-11-06",
- "commit": "5c16c5f",
- "hash_corpus": "6beaa74621c0e807",
+ "grabado": "2026-12-03",
+ "commit": "6ff1831",
+ "hash_corpus": "7ddc5852ff63dd66",
  "hash_prompts": "70bb169cd7ccc19c",
  "pasos": [
   {
@@ -18,7 +18,7 @@
    "tokens_entrada": 434,
    "tokens_salida": 91,
    "costo_usd": 0.000358,
-   "latencia_ms": 1479
+   "latencia_ms": 1481
   },
   {
    "id": "evaluar",
@@ -26,10 +26,10 @@
    "titulo": "Evaluate against his case studies",
    "resumen": "One judgment per requirement, with 159 excerpts from the portfolio.",
    "modelo": "gemini-3.8-flash",
-   "tokens_entrada": 7961,
-   "tokens_salida": 3001,
-   "costo_usd": 0.034449,
-   "latencia_ms": 59009
+   "tokens_entrada": 8236,
+   "tokens_salida": 5155,
+   "costo_usd": 0.051016,
+   "latencia_ms": 37537
   },
   {
    "id": "validar",
@@ -43,54 +43,54 @@
   {
    "texto": "PhD in machine learning or a related field",
    "estado": "sin_evidencia",
-   "motivo": "His portfolio shows a bachelor's degree in business administration, with no record of a doctoral degree.",
+   "motivo": "His portfolio shows a bachelor's degree in business administration, with no evidence of a PhD in machine learning or any related field.",
    "evidencia": [],
    "degradado": false
   },
   {
    "texto": "Publications at NeurIPS, ICML or ACL",
    "estado": "sin_evidencia",
-   "motivo": "His portfolio contains no record of research publications at conferences such as NeurIPS, ICML, or ACL.",
+   "motivo": "There is no record of research publications at NeurIPS, ICML, ACL, or other academic conferences in his portfolio.",
    "evidencia": [],
    "degradado": false
   },
   {
    "texto": "Training large models with PyTorch on GPU clusters",
    "estado": "sin_evidencia",
-   "motivo": "His portfolio focuses on integrating external foundation models and APIs rather than training models with PyTorch on GPU clusters.",
+   "motivo": "His cases focus on integrating and orchestrating pre-trained models via APIs, without evidence of training large models using PyTorch on GPU clusters.",
    "evidencia": [],
    "degradado": false
   },
   {
    "texto": "Inference optimization in C++ or Rust",
    "estado": "sin_evidencia",
-   "motivo": "His portfolio shows no evidence of using C++ or Rust for inference optimization.",
+   "motivo": "His portfolio includes development in Python, TypeScript, and R, but shows no evidence of inference optimization or programming in C++ or Rust.",
    "evidencia": [],
    "degradado": false
   },
   {
    "texto": "Running workloads on Kubernetes",
    "estado": "sin_evidencia",
-   "motivo": "His cases document deployments on Cloud Run, with no evidence of managing or running workloads on Kubernetes.",
+   "motivo": "His infrastructure experience centers on Google Cloud Run and serverless cloud services, with no evidence of running workloads on Kubernetes.",
    "evidencia": [],
    "degradado": false
   },
   {
    "texto": "Designing evaluations for language models",
    "estado": "parcial",
-   "motivo": "He built an evaluation runner with cost and latency gates and analyzed conversation failures, but his cases do not document designing evaluations for model output quality.",
+   "motivo": "He built an eval runner focused on cost and latency gates and analyzed chat conversations to classify failure modes, but his cases lack evidence of designing automated accuracy or generation quality evaluations for language models.",
    "evidencia": [
     {
      "id": "fundamentum.paso2",
      "fuente": "Fundamentum",
      "url": "/en/projects/fundamentum/",
-     "fragmento": "plus an eval runner with a cost and latency gate."
+     "fragmento": "Scope and budget guardrails, plus an eval runner with a cost and latency gate."
     },
     {
-     "id": "mcp.decision2",
+     "id": "mcp.resultado",
      "fuente": "Osaka, media MCP server",
      "url": "/en/projects/mcp/",
-     "fragmento": "I led a review of 484 real conversations to find where answers failed and why."
+     "fragmento": "To measure real quality, I analyzed 484 conversations and classified failures such as empty answers or made-up data."
     }
    ],
    "degradado": false
@@ -98,9 +98,9 @@
  ],
  "instrucciones_ignoradas": [],
  "totales": {
-  "costo_usd": 0.034807,
-  "latencia_ms": 60488,
-  "tokens": 11487
+  "costo_usd": 0.051374,
+  "latencia_ms": 39018,
+  "tokens": 13916
  },
  "costo_ataques_usd": 0.0,
  "evals": [
