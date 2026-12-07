@@ -12,7 +12,7 @@
     "inventario": "node --experimental-strip-types --no-warnings scripts/inventario.mjs"
   },
   "dependencies": {
-    "astro": "7.4.5"
+    "astro": "7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
